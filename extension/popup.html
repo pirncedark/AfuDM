@@ -5,9 +5,14 @@
 <title>AfuDM</title>
 <style>
   :root {
-    --bg: #14181f; --surface: #1c222c; --line: #2a3340;
-    --text: #e6eaf0; --muted: #8a97a8; --dim: #616e80;
-    --dl: #5b9dff; --done: #46c98b; --err: #f2678a;
+    color-scheme: dark;
+    --bg: #08080A; --bg-bar: rgba(18, 18, 21, 0.87); --bg-solid: #121215;
+    --surface: rgba(255, 255, 255, 0.12); --surface-2: rgba(255, 255, 255, 0.17);
+    --line: rgba(255, 200, 0, 0.32); --line-soft: rgba(255, 200, 0, 0.16);
+    --text: #F6F4EE; --muted: #B8B2A0; --dim: #A39D8D;
+    --dl: #FFC800; --dl-light: #FFE066; --dl-dark: #8C6500; --on-accent: #0A0A0A;
+    --done: #46C98B; --err: #FF6B6B;
+    --primary-gradient: linear-gradient(135deg, #FFE066, #FFC800, #8C6500);
   }
   * { box-sizing: border-box; }
   body {
@@ -23,22 +28,24 @@
   #state { font-size: 11px; color: var(--dim); }
   label { display: block; font-size: 11px; color: var(--muted); margin: 9px 0 4px; }
   input[type="text"], input[type="number"], select {
-    width: 100%; background: #0f131a; border: 1px solid var(--line);
+    width: 100%; background: var(--bg-bar); border: 1px solid var(--line);
     border-radius: 2px; padding: 6px 8px; color: var(--text);
     font-family: Consolas, monospace; font-size: 12px;
   }
+  select option { background: var(--bg-solid); color: var(--text); }
   .row { display: flex; gap: 8px; }
   .row > * { flex: 1; }
   button {
-    background: var(--dl); border: 0; border-radius: 2px; color: #08131f;
+    background: var(--primary-gradient); border: 0; border-radius: 2px; color: var(--on-accent);
     font-weight: 600; padding: 7px 10px; cursor: pointer; font-size: 12.5px;
   }
-  button.ghost { background: none; border: 1px solid var(--line); color: var(--text); font-weight: 400; }
+  button.ghost { background: var(--surface); border: 1px solid var(--line); color: var(--text); font-weight: 400; }
+  button.ghost:hover { background: var(--surface-2); }
   button:hover { filter: brightness(1.1); }
   .media { margin-top: 10px; max-height: 148px; overflow: auto; }
   .media div {
     display: flex; gap: 8px; align-items: center; padding: 5px 0;
-    border-bottom: 1px solid #222a35; font-family: Consolas, monospace; font-size: 11px;
+    border-bottom: 1px solid var(--line-soft); font-family: Consolas, monospace; font-size: 11px;
   }
   .media span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); }
   .media button { padding: 3px 7px; font-size: 11px; }

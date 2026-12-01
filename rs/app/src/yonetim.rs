@@ -253,7 +253,7 @@ pub fn lan_adres(ctx: &ApiCtx) -> Option<String> {
     Some(format!("http://{ip}:{port}/m?code={kod}"))
 }
 
-/// Python `_qr_uret`: adresi PNG data-URI olarak uretir (box 6, kenar 2, #0f131a / #e6eaf0).
+/// Python `_qr_uret`: adresi PNG data-URI olarak uretir (box 6, kenar 2, #08080A / #F6F4EE).
 pub fn qr_uri(metin: &str) -> String {
     let Ok(kod) = qrcode::QrCode::with_error_correction_level(metin.as_bytes(), qrcode::EcLevel::M)
     else {
@@ -265,7 +265,7 @@ pub fn qr_uri(metin: &str) -> String {
     const KENAR: usize = 2;
     let boyut = (modul + 2 * KENAR) * KUTU;
     let mut resim =
-        image::RgbImage::from_pixel(boyut as u32, boyut as u32, image::Rgb([230, 234, 240]));
+        image::RgbImage::from_pixel(boyut as u32, boyut as u32, image::Rgb([246, 244, 238]));
     for y in 0..modul {
         for x in 0..modul {
             if matches!(renkler[y * modul + x], qrcode::types::Color::Dark) {
@@ -273,11 +273,7 @@ pub fn qr_uri(metin: &str) -> String {
                 let by = (y + KENAR) * KUTU;
                 for dy in 0..KUTU {
                     for dx in 0..KUTU {
-                        resim.put_pixel(
-                            (bx + dx) as u32,
-                            (by + dy) as u32,
-                            image::Rgb([15, 19, 26]),
-                        );
+                        resim.put_pixel((bx + dx) as u32, (by + dy) as u32, image::Rgb([8, 8, 10]));
                     }
                 }
             }

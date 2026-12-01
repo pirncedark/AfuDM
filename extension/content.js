@@ -54,33 +54,33 @@
     kok.innerHTML = `
       <style>
         :host { all: initial; }
-        .kutu { font: 13px/1.3 "Segoe UI", system-ui, sans-serif; color: #e6eaf0; }
+        .kutu { font: 13px/1.3 "Segoe UI", system-ui, sans-serif; color: #F6F4EE; }
         .ana {
           display: inline-flex; align-items: center; gap: 7px; cursor: pointer;
-          background: #0f131aee; color: #e6eaf0; border: 1px solid #5b9dff;
+          background: rgba(18, 18, 21, 0.92); color: #F6F4EE; border: 1px solid #FFC800;
           border-radius: 6px; padding: 6px 11px; font: inherit; font-weight: 600;
-          box-shadow: 0 4px 16px #0008;
+          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.55);
           /* Surukleme: tarayicinin kendi kaydirma/secim jesti araya girmesin */
           touch-action: none; user-select: none; cursor: grab;
         }
         .ana:active { cursor: grabbing; }
-        .ana:hover { background: #1c2a3f; }
-        .ana svg { width: 14px; height: 14px; stroke: #5b9dff; fill: none; stroke-width: 2; }
+        .ana:hover { background: rgba(255, 200, 0, 0.17); }
+        .ana svg { width: 14px; height: 14px; stroke: #FFC800; fill: none; stroke-width: 2; }
         .menu {
           margin-top: 6px; min-width: 210px; max-height: 300px; overflow: auto;
-          background: #14181ff5; border: 1px solid #2a3340; border-radius: 6px;
-          box-shadow: 0 8px 24px #000a; padding: 4px 0;
+          background: rgba(18, 18, 21, 0.96); border: 1px solid rgba(255, 200, 0, 0.32); border-radius: 6px;
+          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65); padding: 4px 0;
         }
         .secenek {
           display: flex; justify-content: space-between; gap: 14px; width: 100%;
-          padding: 7px 12px; background: none; border: 0; color: #e6eaf0;
+          padding: 7px 12px; background: none; border: 0; color: #F6F4EE;
           font: inherit; text-align: left; cursor: pointer;
         }
-        .secenek:hover { background: #5b9dff2e; }
-        .secenek small { color: #8a97a8; font-variant-numeric: tabular-nums; }
-        .bilgi { padding: 8px 12px; color: #8a97a8; }
-        .bilgi.iyi { color: #46c98b; }
-        .bilgi.kotu { color: #f2678a; }
+        .secenek:hover { background: rgba(255, 200, 0, 0.18); }
+        .secenek small { color: #B8B2A0; font-variant-numeric: tabular-nums; }
+        .bilgi { padding: 8px 12px; color: #B8B2A0; }
+        .bilgi.iyi { color: #46C98B; }
+        .bilgi.kotu { color: #FF6B6B; }
       </style>
       <div class="kutu">
         <button class="ana" type="button">
@@ -408,10 +408,10 @@
     stil.textContent = `
       .toast {
         display: flex; align-items: center; gap: 10px;
-        background: rgba(15, 23, 42, 0.95);
-        color: #f1f5f9; border: 1px solid rgba(59, 130, 246, 0.4);
+        background: rgba(18, 18, 21, 0.95);
+        color: #F6F4EE; border: 1px solid rgba(255, 200, 0, 0.40);
         border-radius: 10px; padding: 10px 16px;
-        box-shadow: 0 10px 25px -5px rgba(0,0,0,0.5), 0 8px 10px -6px rgba(0,0,0,0.4);
+        box-shadow: 0 10px 25px -5px rgba(0,0,0,0.55), 0 8px 10px -6px rgba(0,0,0,0.45);
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
         font-size: 13px; line-height: 1.4;
         opacity: 0; transform: translateY(-12px) scale(0.96);
@@ -421,13 +421,13 @@
       .toast.acik { opacity: 1; transform: translateY(0) scale(1); }
       .icon {
         width: 24px; height: 24px; flex-shrink: 0;
-        background: #2563eb; border-radius: 6px;
+        background: linear-gradient(135deg, #FFE066, #FFC800, #8C6500); border-radius: 6px;
         display: flex; align-items: center; justify-content: center;
-        color: #fff; font-weight: bold; font-size: 12px;
+        color: #0A0A0A; font-weight: bold; font-size: 12px;
       }
       .govde { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-      .baslik { font-weight: 600; font-size: 13px; color: #fff; }
-      .mesaj { font-size: 12px; color: #94a3b8; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 260px; }
+      .baslik { font-weight: 600; font-size: 13px; color: #F6F4EE; }
+      .mesaj { font-size: 12px; color: #B8B2A0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 260px; }
     `;
     const kutu = document.createElement("div");
     kutu.className = "toast";
