@@ -19,5 +19,5 @@ dependencies {
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.jetbrains.kotlin:kotlin-test-junit:2.4.10")
     testImplementation(kotlin("test"))
-    testImplementation("org.json:json:20240303")
+    testImplementation("org.json:json:20260814")
 }
