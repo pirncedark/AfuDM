@@ -166,7 +166,13 @@ $base = {_ps_q(base)}
 $source = {_ps_q(source)}
 $backup = {_ps_q(backup)}
 $pidToWait = {os.getpid()}
-while (Get-Process -Id $pidToWait -ErrorAction SilentlyContinue) {{ Start-Sleep -Milliseconds 400 }}
+# Bekleme yok: ana surec 2 sn icinde kendiliginden kapanmadiysa agaci ile birlikte,
+# sonra BASE altindaki tum cocuk surecler (aria2c, yt-dlp, ffmpeg, motor) zorla kapatilir.
+for ($i = 0; $i -lt 5 -and (Get-Process -Id $pidToWait -ErrorAction SilentlyContinue); $i++) {{ Start-Sleep -Milliseconds 400 }}
+if (Get-Process -Id $pidToWait -ErrorAction SilentlyContinue) {{ & taskkill.exe /PID $pidToWait /T /F 2>&1 | Out-Null }}
+$self = $PID
+Get-Process -ErrorAction SilentlyContinue | Where-Object {{ $_.Id -ne $self -and $_.Path -and $_.Path.StartsWith($base, [System.StringComparison]::OrdinalIgnoreCase) }} | ForEach-Object {{ & taskkill.exe /PID $_.Id /T /F 2>&1 | Out-Null }}
+Start-Sleep -Milliseconds 300
 $skip = @("data", "downloads", "plugins")
 # Yalniz yeni paketin ust duzeyinde bulunan ogeler yedeklenir/degistirilir;
 # BASE beklenmedik bir klasor olsa bile baska dosyalara dokunulmaz.

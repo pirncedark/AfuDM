@@ -390,13 +390,15 @@ class Api:
                 return {"ok": True, "zaten": True}
             if otomatik and self.manager.store.get("guncelleme_otomatik", True) is False:
                 return {"ok": True, "iptal": True}
-            neden = self._guncelleme_mesgul(zorla)
-            if neden:
-                return {"ok": True, "bekle": True, "neden": neden}
-            def son_kontrol() -> bool:
-                return (not self._guncelleme_mesgul(zorla)
-                        and (not otomatik or self.manager.store.get("guncelleme_otomatik", True) is not False))
-            sonuc = guncelleme.uygula(son_kontrol=son_kontrol)
+            # Bekleme yok: aria2 oturumu kaydedilerek temiz kapatilir; aktif indirmeler
+            # yeniden acilista oturum dosyasindan kaldigi yerden devam eder.
+            def temiz_kapat() -> bool:
+                try:
+                    self.manager.stop()
+                except Exception:
+                    pass
+                return True
+            sonuc = guncelleme.uygula(son_kontrol=temiz_kapat)
             if sonuc.get("ok") and not sonuc.get("bekle"):
                 self._cikiliyor = True
                 if self._window:

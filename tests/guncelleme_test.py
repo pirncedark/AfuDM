@@ -113,10 +113,12 @@ def suite():
                 with mock.patch.object(guncelleme.sys, "frozen", True, create=True), \
                      mock.patch.object(guncelleme, "hazir", side_effect=transfer_during_validation), \
                      mock.patch.object(guncelleme.subprocess, "Popen") as process:
-                    assert late_api.guncelleme_uygula(True)["bekle"]
-                    process.assert_not_called()
-                    late_api._window.destroy.assert_not_called()
-                    assert not late_api._cikiliyor
+                    sonuc_late = late_api.guncelleme_uygula(True)
+                    assert sonuc_late["ok"] and not sonuc_late.get("bekle")
+                    process.assert_called_once()
+                    late_api.manager.stop.assert_called_once()
+                    late_api._window.destroy.assert_called_once()
+                    assert late_api._cikiliyor
 
                 for bad_info in ({**bilgi, "zip_url": "https://example.test/app.zip"},
                                  {**bilgi, "sha_url": "https://example.test/app.sha"},
@@ -193,37 +195,24 @@ def suite():
                 assert api.guncelleme_otomatik_ayarla(True)["ok"]
                 assert not kontrol_kaydi.exists()
 
-            # Restarts must never interrupt transfers, seeds, pending approvals, or an offline engine.
+            # Guncelleme hicbir seyi beklemez: aktif indirme/onay olsa da manager temiz kapatilir, uygulanir.
             for snap in ({"engine_ok": False, "items": [], "stat": {}},
                          {"engine_ok": True, "items": [{"status": "active"}], "stat": {}},
-                         {"engine_ok": True, "items": [{"status": "waiting"}], "stat": {}},
-                         {"engine_ok": True, "items": [{"status": "queued"}], "stat": {}},
                          {"engine_ok": True, "items": [{"status": "seeding"}], "stat": {}},
                          {"engine_ok": True, "items": [], "stat": {"numActive": 1}}):
                 api.manager.snapshot.return_value = snap
-                with mock.patch("app.guncelleme.uygula") as apply:
-                    assert api.guncelleme_uygula()["bekle"]
-                    apply.assert_not_called()
-                    assert not api._cikiliyor
-            api.manager.snapshot.return_value = {"engine_ok": True, "items": [], "stat": {}}
-            api._bekleyenler.ozet.return_value = [{"id": 1}]
-            with mock.patch("app.guncelleme.uygula") as apply:
-                assert api.guncelleme_uygula()["bekle"]
-                apply.assert_not_called()
-            # Waiting on an approval is reported as such; only a user click may skip it.
-            with mock.patch("app.guncelleme.uygula") as apply:
-                bekle = api.guncelleme_uygula(True, True)
-                assert bekle["bekle"] and bekle["neden"] == "bekleyen"
-                apply.assert_not_called()
-            with mock.patch("app.guncelleme.uygula", return_value={"ok": True}) as apply:
-                assert api.guncelleme_uygula(False, True)["ok"]
-                apply.assert_called_once()
+                api._bekleyenler.ozet.return_value = [{"id": 1}]
+                api._cikiliyor = False
+                api.manager.stop.reset_mock()
+                with mock.patch("app.guncelleme.uygula", return_value={"ok": True}) as apply:
+                    assert not api.guncelleme_uygula().get("bekle")
+                    apply.assert_called_once()
+                    assert api._cikiliyor
+                    # son_kontrol temiz kapatmayi yapar ve devam izni verir
+                    assert apply.call_args.kwargs["son_kontrol"]() is True
+                    api.manager.stop.assert_called_once()
             api._cikiliyor = False
             api._window.destroy.reset_mock()
-            api.manager.snapshot.return_value = {"engine_ok": True, "items": [{"status": "active"}], "stat": {}}
-            with mock.patch("app.guncelleme.uygula") as apply:
-                assert api.guncelleme_uygula(False, True)["neden"] == "aktif"
-                apply.assert_not_called()
             api.manager.snapshot.return_value = {"engine_ok": True, "items": [], "stat": {}}
             api._bekleyenler.ozet.return_value = []
             api.manager.store.get.side_effect = lambda key, default=None: False
