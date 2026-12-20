@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.4.11](https://github.com/pirncedark/AfuDM/compare/v3.4.10...v3.4.11) (2026-12-20)
+
+
+### Bug Fixes
+
+* restart updater without waiting, fill missing format sizes, ship extension fixes ([#181](https://github.com/pirncedark/AfuDM/issues/181)) ([a71c2ec](https://github.com/pirncedark/AfuDM/commit/a71c2ecc3539a0aa55cfeeda4235455487d5fd95))
+
 ## [3.4.10](https://github.com/pirncedark/AfuDM/compare/v3.4.9...v3.4.10) (2026-11-28)
 
 
