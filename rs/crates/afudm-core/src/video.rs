@@ -88,6 +88,84 @@ fn secenek_dogru(o: &JsonMap, anahtar: &str) -> bool {
     o.get(anahtar).is_some_and(dogru_mu)
 }
 
+/// Bos `filesize` icin sirayla: filesize_approx, tbr(kbps) x sure / 8. Ikincisi tahmindir.
+fn boyut_sec(fmt: &Json, filesize: Json, data: &Json) -> (Json, bool) {
+    if dogru_mu(&filesize) {
+        return (filesize, false);
+    }
+    let approx = al(fmt, "filesize_approx");
+    if dogru_mu(&approx) {
+        return (approx, true);
+    }
+    let tbr = al(fmt, "tbr").as_f64().unwrap_or(0.0);
+    let sure = al(data, "duration").as_f64().unwrap_or(0.0);
+    if tbr > 0.0 && sure > 0.0 {
+        return (json!((tbr * 1000.0 * sure / 8.0) as u64), true);
+    }
+    (Json::Null, false)
+}
+
+/// Hala bos boyutlari bicim URL'sine HEAD (Content-Length, 3 sn) atarak doldurur; en fazla 6 paralel.
+fn head_ile_doldur(sonuc: &mut Json, data: &Json) {
+    let ham = data
+        .get("formats")
+        .and_then(|f| f.as_array())
+        .cloned()
+        .unwrap_or_default();
+    let Some(cikti) = sonuc.get_mut("formats").and_then(|f| f.as_array_mut()) else {
+        return;
+    };
+    let eksik: Vec<usize> = (0..cikti.len().min(ham.len()))
+        .filter(|&i| !dogru_mu(&cikti[i]["filesize"]))
+        .take(6)
+        .collect();
+    let agent = ureq::Agent::new_with_config(
+        ureq::Agent::config_builder()
+            .timeout_global(Some(std::time::Duration::from_secs(3)))
+            .build(),
+    );
+    let sonuclar: Vec<(usize, Option<u64>)> = std::thread::scope(|s| {
+        let isler: Vec<_> = eksik
+            .iter()
+            .map(|&i| {
+                let (agent, fmt) = (&agent, &ham[i]);
+                s.spawn(move || (i, head_boyut(agent, fmt)))
+            })
+            .collect();
+        isler.into_iter().filter_map(|h| h.join().ok()).collect()
+    });
+    for (i, boyut) in sonuclar {
+        if let Some(n) = boyut {
+            cikti[i]["filesize"] = json!(n);
+            cikti[i]["filesize_approx"] = json!(true);
+        }
+    }
+}
+
+fn head_boyut(agent: &ureq::Agent, fmt: &Json) -> Option<u64> {
+    let url = fmt.get("url")?.as_str()?;
+    if !url.starts_with("http://") && !url.starts_with("https://") {
+        return None;
+    }
+    let mut istek = agent.head(url);
+    if let Some(basliklar) = fmt.get("http_headers").and_then(|h| h.as_object()) {
+        for (k, v) in basliklar {
+            if let Some(v) = v.as_str() {
+                istek = istek.header(k.as_str(), v);
+            }
+        }
+    }
+    let yanit = istek.call().ok()?;
+    let n: u64 = yanit
+        .headers()
+        .get("content-length")?
+        .to_str()
+        .ok()?
+        .parse()
+        .ok()?;
+    (n > 0).then_some(n)
+}
+
 /// Python probe_sonucu(): yt-dlp -J ciktisini Afu sekline cevirir.
 pub(crate) fn probe_sonucu(url: &str, data: &Json) -> Json {
     let formats: Vec<Json> = data
@@ -97,12 +175,8 @@ pub(crate) fn probe_sonucu(url: &str, data: &Json) -> Json {
             dizi.iter()
                 .map(|fmt| {
                     let filesize = al(fmt, "filesize");
-                    let filesize = if dogru_mu(&filesize) {
-                        filesize
-                    } else {
-                        al(fmt, "filesize_approx")
-                    };
-                    json!({
+                    let (filesize, tahmin) = boyut_sec(fmt, filesize, data);
+                    let mut cikti = json!({
                         "id": al(fmt, "format_id"),
                         "ext": al(fmt, "ext"),
                         "height": al(fmt, "height"),
@@ -112,7 +186,11 @@ pub(crate) fn probe_sonucu(url: &str, data: &Json) -> Json {
                         "acodec": al(fmt, "acodec"),
                         "filesize": filesize,
                         "note": al(fmt, "format_note"),
-                    })
+                    });
+                    if tahmin {
+                        cikti["filesize_approx"] = json!(true);
+                    }
+                    cikti
                 })
                 .collect()
         })
@@ -212,7 +290,9 @@ pub fn probe_video(m: &Manager, url: &str) -> Result<Json> {
         return Err(AfuError::Engine(mesaj.chars().take(500).collect()));
     }
     let data: Json = serde_json::from_str(&String::from_utf8_lossy(&stdout))?;
-    Ok(probe_sonucu(url, &data))
+    let mut sonuc = probe_sonucu(url, &data);
+    head_ile_doldur(&mut sonuc, &data);
+    Ok(sonuc)
 }
 
 fn ortam(m: &Manager) -> Ortam {
@@ -577,6 +657,16 @@ pub(crate) fn gidler(m: &Manager) -> HashSet<String> {
 #[cfg(test)]
 mod testler {
     use super::*;
+
+    #[test]
+    fn bos_boyut_tbr_ile_tahmin_edilir() {
+        let s = probe_sonucu(
+            "u",
+            &json!({"duration": 10, "formats": [{"format_id": "a", "tbr": 800.0}]}),
+        );
+        assert_eq!(s["formats"][0]["filesize"], json!(1_000_000));
+        assert_eq!(s["formats"][0]["filesize_approx"], json!(true));
+    }
 
     #[test]
     fn probe_formatlari_ve_varsayilanlari_cikarir() {

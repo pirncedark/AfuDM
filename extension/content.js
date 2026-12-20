@@ -67,7 +67,7 @@
         .ana:hover { background: #1c2a3f; }
         .ana svg { width: 14px; height: 14px; stroke: #5b9dff; fill: none; stroke-width: 2; }
         .menu {
-          margin-top: 6px; min-width: 210px; max-height: 300px; overflow: auto;
+          margin-top: 6px; min-width: 210px; max-width: min(420px, 90vw); max-height: 300px; overflow: auto;
           background: #14181ff5; border: 1px solid #2a3340; border-radius: 6px;
           box-shadow: 0 8px 24px #000a; padding: 4px 0;
         }
@@ -77,7 +77,8 @@
           font: inherit; text-align: left; cursor: pointer;
         }
         .secenek:hover { background: #5b9dff2e; }
-        .secenek small { color: #8a97a8; font-variant-numeric: tabular-nums; }
+        .secenek span { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .secenek small { flex: 0 0 auto; margin-left: auto; white-space: nowrap; color: #8a97a8; font-variant-numeric: tabular-nums; }
         .bilgi { padding: 8px 12px; color: #8a97a8; }
         .bilgi.iyi { color: #46c98b; }
         .bilgi.kotu { color: #f2678a; }
