@@ -12,8 +12,10 @@ import os
 import re
 import subprocess
 import tempfile
+import urllib.request
 import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -227,6 +229,42 @@ def is_video_site(url: str) -> bool:
     return ".m3u8" in lowered or ".mpd" in lowered
 
 
+def _head_boyut(fmt: dict) -> int | None:
+    """Bicim URL'sine HEAD atip Content-Length'i okur (3 sn)."""
+    url = fmt.get("url") or ""
+    if not url.startswith(("http://", "https://")):
+        return None
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers=fmt.get("http_headers") or {})
+        with urllib.request.urlopen(req, timeout=3) as resp:
+            n = int(resp.headers.get("Content-Length") or 0)
+        return n or None
+    except Exception:
+        return None
+
+
+def _boyut_doldur(formats: list, ham: list, duration) -> None:
+    """filesize bos kalan bicimleri sirayla tbr*sure/8 ve HEAD ile doldurur (tahmin: filesize_approx)."""
+    eksik = []
+    for out, fmt in zip(formats, ham):
+        if out.get("filesize"):
+            continue
+        tbr = fmt.get("tbr")
+        if tbr and duration:
+            out["filesize"] = int(float(tbr) * 1000 * float(duration) / 8)
+            out["filesize_approx"] = True
+        else:
+            eksik.append((out, fmt))
+    eksik = eksik[:6]
+    if not eksik:
+        return
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        for (out, _), n in zip(eksik, ex.map(lambda e: _head_boyut(e[1]), eksik)):
+            if n:
+                out["filesize"] = n
+                out["filesize_approx"] = True
+
+
 def probe(url: str, timeout: float = 90.0) -> dict:
     """Video bilgisi + format listesi (indirmeden once kalite secimi icin)."""
     cmd = [
@@ -260,6 +298,9 @@ def probe(url: str, timeout: float = 90.0) -> dict:
                 "note": fmt.get("format_note"),
             }
         )
+        if not fmt.get("filesize") and formats[-1]["filesize"]:
+            formats[-1]["filesize_approx"] = True
+    _boyut_doldur(formats, data.get("formats") or [], data.get("duration"))
     return {
         "title": data.get("title") or url,
         "duration": data.get("duration"),
