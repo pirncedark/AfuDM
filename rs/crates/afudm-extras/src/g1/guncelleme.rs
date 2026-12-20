@@ -577,12 +577,11 @@ impl Guncelleme {
     pub fn uygula(
         &self,
         store: &dyn Store,
-        snapshot: &dyn Fn() -> Result<Json>,
-        bekleyen_var: bool,
+        _snapshot: &dyn Fn() -> Result<Json>,
+        _bekleyen_var: bool,
         otomatik: bool,
-        zorla: bool,
+        _zorla: bool,
     ) -> Json {
-        let zorla = zorla && !otomatik;
         let mut cikiliyor = self.cikiliyor.lock().expect("cikiliyor kilidi");
         if *cikiliyor {
             return json!({"ok": true, "zaten": true});
@@ -590,14 +589,8 @@ impl Guncelleme {
         if otomatik && otomatik_kapali(store) {
             return json!({"ok": true, "iptal": true});
         }
-        let neden = mesgul_nedeni(snapshot, bekleyen_var, zorla);
-        if !neden.is_empty() {
-            return json!({"ok": true, "bekle": true, "neden": neden});
-        }
-        let son = || {
-            mesgul_nedeni(snapshot, bekleyen_var, zorla).is_empty()
-                && (!otomatik || !otomatik_kapali(store))
-        };
+        // Bekleme yok: aktif indirmeler/onaylar oturum dosyasindan yeniden acilista devam eder.
+        let son = || !otomatik || !otomatik_kapali(store);
         let sonuc = uygula_paket(&self.data, &self.base, self.paketli, Some(&son));
         if truthy(&sonuc["ok"]) && !truthy(&sonuc["bekle"]) {
             *cikiliyor = true;
@@ -996,9 +989,10 @@ mod tests {
         assert_eq!(mesgul_nedeni(&calisan, false, false), "aktif");
         assert_eq!(mesgul_nedeni(&bosta, true, false), "bekleyen");
         assert_eq!(mesgul_nedeni(&bosta, true, true), "");
+        // Aktif indirme olsa da bekleme yok: paketsizde dogrudan paketsiz hatasi doner.
         assert_eq!(
             g.uygula(&store, &calisan, false, false, false),
-            json!({"ok": true, "bekle": true, "neden": "aktif"})
+            json!({"ok": false, "hata": "Güncelleme yalnız paketli sürümde çalışır."})
         );
         // Bosta ama paketli degil: betik calistirilmadan hata doner.
         assert_eq!(

@@ -807,9 +807,19 @@ function kaliteListesi(info) {
     }));
 }
 
+/* Kayitli anahtar AfuDM'inkiyle uyusmuyorsa (yeniden kurulum/eski kopya) uzanti
+   "bu siteyi tanimiyor" der. Eski anahtari at; eslesme alarmi yenisini alir. */
+async function eskiAnahtariTemizle() {
+  await chrome.storage.local.remove("token");
+  await chrome.storage.local.set({ eslesmeBitis: Date.now() + 10 * 60 * 1000 });
+  chrome.alarms.create("afudm-eslesme", { periodInMinutes: 0.5 });
+  kendiligindenEslesme();
+}
+
 async function afudmGet(cfg, yol) {
   const yanit = await fetch(endpoint(cfg, yol), { headers: { "X-AfuDM-Token": cfg.token } });
   const veri = await yanit.json().catch(() => ({}));
+  if (veri.code === "GECERSIZ_TOKEN") await eskiAnahtariTemizle();
   if (!yanit.ok || veri.ok === false) {
     throw new Error(veri.error || chrome.i18n.getMessage("msgNoResponse", [String(yanit.status)]));
   }
@@ -874,6 +884,7 @@ async function videoSecenekleri(cfg, sender, frameUrl, metinler, oynaticiBaslikl
   const dosyaSecenekleri = [];
   const dosyalar = new Set();
   let videoDosyasiVar = false;
+  let adOkunmaz = false;         // CDN'in rastgele ad verdigi dosya var (Instagram/Facebook)
   for (const kayit of medya.filter((m) => m.kind === "file").slice(0, 8)) {
     if (dosyalar.has(kayit.url) || dosyalar.size >= 4) continue;
     dosyalar.add(kayit.url);
@@ -881,8 +892,14 @@ async function videoSecenekleri(cfg, sender, frameUrl, metinler, oynaticiBaslikl
     // Dosya ADI yazilsin: YouTube'da yakalananlarin hepsi ".mp3" oldugu icin
     // eski etiket ("Dosya · MP3") DORT KEZ AYNI gorunuyordu.
     const ad = dosyaAdi(kayit.url);
+    /* Instagram/Facebook CDN adlari rastgele karakter yigini ("AQOyYiPC...").
+       Uzantisiz ad okunmaz; yerine "Video" yaz. Ayni ad tekrar gelirse atla. */
+    const okunur = /\.[a-z0-9]{2,4}$/i.test(ad);
+    if (!okunur) adOkunmaz = true;
+    const etiket = okunur ? ad : (SES_UZANTI.test(kayit.url) ? "Ses" : "Video");
+    if (!okunur && dosyaSecenekleri.some((d) => d.label === etiket && d.boyut === (Number(kayit.size) || 0))) continue;
     dosyaSecenekleri.push({
-      label: ad || chrome.i18n.getMessage("vpFile"),
+      label: etiket || chrome.i18n.getMessage("vpFile"),
       detail: insanBoyut(kayit.size), url: kayit.url, kind: "http", referer,
       boyut: Number(kayit.size) || 0,
     });
@@ -893,7 +910,8 @@ async function videoSecenekleri(cfg, sender, frameUrl, metinler, oynaticiBaslikl
      kullanici kalite listesi yerine dort tane ayni "Dosya · MP3" goruyordu.
      Gercek cozunurluk listesi yt-dlp'den gelir — HLS/DASH ana listesi de
      indirilebilir bir VIDEO dosyasi da yoksa sayfayi AfuDM'e sor. */
-  if (!secenekler.length && !videoDosyasiVar) {
+  if (!secenekler.length && (!videoDosyasiVar || adOkunmaz)) {
+    /* Ham dosya adi okunmuyorsa ("AQMRKq...") menu ona birakilmaz: kalite satirlari yt-dlp'den gelir. */
     const sayfa = sender.tab?.url || referer;
     probeDenendi = true;
     try {
@@ -966,7 +984,7 @@ async function videoIndir(cfg, sender, secenek, frameUrl) {
       quality: secenek.quality,
       audio_only: !!secenek.audio_only,
       // HLS adresinde yt-dlp anlamli baslik bulamaz ("master"): sekme basligi kullanilir.
-      title: secenek.kind === "video" ? (sender.tab?.title || "") : undefined,
+      title: secenek.kind === "video" && /\.(m3u8|mpd)(\?|$)/i.test(secenek.url) ? (sender.tab?.title || "") : undefined,
       /* Oynaticinin listeye gonderdigi ek basliklar (imza, Origin, X-*):
          parcalar da AYNI basliklarla istenmezse 403 doner. Cerez ve kimlik
          basliklari maestro tarafinda zaten ayiklanir. */
