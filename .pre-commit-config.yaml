@@ -1,0 +1,59 @@
+default_install_hook_types: [pre-commit, commit-msg, pre-push]
+default_stages: [pre-commit]
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+        args: [--markdown-linebreak-ext=md]
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-json
+      - id: check-toml
+      - id: check-added-large-files
+        args: [--maxkb=1024]
+        # WizardCut vendor dosyaları (kaynak-sabitli FFmpegKitNext AAR, baseline profile) aynen tutulur.
+        exclude: ^AfuTube/feature/wizardcut/(third_party/ffmpeg-kit-next/ffmpeg-kit-next-8\.1\.0\.aar|src/main/baseline-prof\.txt)$
+      - id: check-merge-conflict
+      - id: mixed-line-ending
+        args: [--fix=no]
+
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks
+
+  - repo: https://github.com/commitizen-tools/commitizen
+    rev: v4.19.0
+    hooks:
+      - id: commitizen
+        stages: [commit-msg]
+
+  - repo: https://github.com/zizmorcore/zizmor-pre-commit
+    rev: v1.30.1
+    hooks:
+      - id: zizmor
+        args: [--min-severity=medium]
+
+  - repo: https://github.com/rhysd/actionlint
+    rev: v1.7.12
+    hooks:
+      - id: actionlint
+        # shellcheck yalniz Linux'ta var; bilgi duzeyi notlar CI'i kirmasin
+        args: [-ignore, 'SC[0-9]+:info:']
+
+  - repo: local
+    hooks:
+      - id: afudm-rust-tests
+        name: AfuDM Rust testleri
+        entry: cargo test --locked --manifest-path rs/Cargo.toml
+        language: system
+        stages: [pre-push]
+        pass_filenames: false
+      - id: afudm-app-tests
+        name: AfuDM Rust uygulama testleri
+        entry: cargo test --locked --manifest-path rs/app/Cargo.toml
+        language: system
+        stages: [pre-push]
+        pass_filenames: false

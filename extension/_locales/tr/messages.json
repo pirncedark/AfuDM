@@ -1,0 +1,265 @@
+{
+  "handoffRetry": {"message": "AfuDM indirmeyi alamadı. Eklenti menüsünden yeniden deneyin."},
+  "handoffUnavailable": {"message": "AfuDM kapalı — açmak için tıklayın."},
+  "handoffTimeout": {"message": "AfuDM yanıt vermedi — yeniden deneyin."},
+  "handoffRejected": {"message": "AfuDM isteği reddetti — eklenti menüsünden yeniden deneyin."},
+  "handoffServer": {"message": "AfuDM indirmeyi ekleyemedi — yeniden deneyin."},
+  "appName": {
+    "message": "AfuDM link yakalayıcı"
+  },
+  "appDesc": {
+    "message": "Tarayıcıdaki indirmeleri ve sayfadaki videoları AfuDM'e yönlendirir."
+  },
+  "actionTitle": {
+    "message": "AfuDM"
+  },
+  "stateConnecting": {
+    "message": "bağlanıyor"
+  },
+  "stateRunning": {
+    "message": "AfuDM çalışıyor · 127.0.0.1:$PORT$",
+    "placeholders": {
+      "port": {
+        "content": "$1"
+      }
+    }
+  },
+  "stateOff": {
+    "message": "AfuDM kapalı"
+  },
+  "labelUrl": {
+    "message": "Bağlantı"
+  },
+  "qBest": {
+    "message": "En iyi kalite"
+  },
+  "q1080": {
+    "message": "1080p"
+  },
+  "q720": {
+    "message": "720p"
+  },
+  "qAudio": {
+    "message": "Sadece ses (mp3)"
+  },
+  "btnDownload": {
+    "message": "İndir"
+  },
+  "btnGet": {
+    "message": "Al"
+  },
+  "labelMedia": {
+    "message": "Bu sayfada bulunan medya"
+  },
+  "connSettings": {
+    "message": "Bağlantı ayarları"
+  },
+  "labelPort": {
+    "message": "Port"
+  },
+  "labelToken": {
+    "message": "Anahtar (data/api_endpoint.json içinde)"
+  },
+  "labelMinSize": {
+    "message": "En küçük devralma boyutu (MB)"
+  },
+  "optTakeover": {
+    "message": "Tarayıcı indirmelerini AfuDM devralsın"
+  },
+  "btnPair": {
+    "message": "Otomatik bağlan"
+  },
+  "btnSave": {
+    "message": "Ayarları kaydet"
+  },
+  "msgQueued": {
+    "message": "AfuDM kuyruğuna eklendi."
+  },
+  "msgAddFailed": {
+    "message": "eklenemedi"
+  },
+  "menuLink": {
+    "message": "AfuDM ile indir"
+  },
+  "menuPageVideo": {
+    "message": "Bu sayfadaki videoyu AfuDM ile indir"
+  },
+  "menuSelection": {
+    "message": "AfuDM ile seçili bağlantıları indir"
+  },
+  "menuGrabberPage": {
+    "message": "Sayfadaki bağlantıları AfuDM LinkGrabber'a gönder"
+  },
+  "menuGrabberSelection": {
+    "message": "Seçili bağlantıları AfuDM LinkGrabber'a gönder"
+  },
+  "msgGrabberSent": {
+    "message": "$count$ bağlantı AfuDM LinkGrabber paneline gönderildi",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "msgToastSent": {
+    "message": "$count$ bağlantı AfuDM'e gönderildi",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "msgToastSingle": {
+    "message": "İndirme AfuDM'e aktarıldı"
+  },
+  "notifyResumed": {
+    "message": "AfuDM indirmeye devam ediyor."
+  },
+  "notifyHandoffFailed": {
+    "message": "AfuDM'e devredilemedi: "
+  },
+  "notifyNotRunning": {
+    "message": "AfuDM çalışmıyor. Uygulamayı aç ve tekrar dene."
+  },
+  "notifyNoAddress": {
+    "message": "İndirilecek bir adres bulunamadı."
+  },
+  "notifyAddFailed": {
+    "message": "Eklenemedi: "
+  },
+  "msgTokenEmpty": {
+    "message": "Anahtar boş. AfuDM'de Ayarlar > Uzantıyı bağla'ya basıp \"Otomatik bağlan\"a tıkla ya da data/api_endpoint.json içindeki anahtarı aşağıya yapıştır."
+  },
+  "msgNoUrl": {
+    "message": "Önce bir bağlantı gir."
+  },
+  "msgSaved": {
+    "message": "Ayarlar kaydedildi."
+  },
+  "msgPaired": {
+    "message": "Bağlandı. Artık tarayıcı indirmelerini AfuDM devralıyor."
+  },
+  "msgPairClosed": {
+    "message": "Eşleştirme kapalı — AfuDM'de Ayarlar > Uzantıyı bağla'ya bas, sonra tekrar dene."
+  },
+  "msgNoResponse": {
+    "message": "AfuDM yanıt vermedi ($CODE$)",
+    "placeholders": {
+      "code": {
+        "content": "$1"
+      }
+    }
+  },
+  "optCookies": {
+    "message": "Oturum çerezlerini gönder (giriş gerektiren siteler)"
+  },
+  "vpDownload": {
+    "message": "AfuDM ile indir"
+  },
+  "vpSearching": {
+    "message": "Kaliteler aranıyor…"
+  },
+  "vpNone": {
+    "message": "Bu sayfada indirilebilir video bulunamadı."
+  },
+  "vpNoneProtected": {
+    "message": "Oynatıcının kalite listesi korumalı, okuyamadım."
+  },
+  "vpNoneNoQuality": {
+    "message": "Video akışı bulundu ama kalite listesi boş geldi."
+  },
+  "vpNoneFiltered": {
+    "message": "Yalnızca küçük dosyalar/arayüz sesleri var, video yok."
+  },
+  "vpNoneUnknownSite": {
+    "message": "AfuDM bu siteyi tanımıyor."
+  },
+  "vpNoneNotStarted": {
+    "message": "Video isteği yakalanmadı. Videoyu başlatıp tekrar dene."
+  },
+  "vpDrm": {
+    "message": "Bu video DRM korumalı (Widevine). Şifreli yayın hiçbir yöntemle indirilemez."
+  },
+  "vpAudio": {
+    "message": "Sadece ses"
+  },
+  "vpFile": {
+    "message": "Dosya"
+  },
+  "vpStream": {
+    "message": "tek kalite"
+  },
+  "vpSending": {
+    "message": "AfuDM'e gönderiliyor…"
+  },
+  "optVideoPanel": {
+    "message": "Oynayan videonun üstünde indirme düğmesi göster"
+  },
+  "btnQualities": {
+    "message": "Kaliteler"
+  },
+  "msgProbing": {
+    "message": "Kaliteler alınıyor…"
+  },
+  "msgNoQualities": {
+    "message": "Bu adreste video kalitesi bulunamadı."
+  },
+  "msgQualities": {
+    "message": "$COUNT$ çözünürlük bulundu.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "msgPending": {
+    "message": "AfuDM penceresinde klasörü seç."
+  },
+  "optUzantiAcik": {
+    "message": "AfuDM uzantısı açık"
+  },
+  "msgKapaliNot": {
+    "message": "Uzantı kapalı: indirmeler devralınmıyor, video düğmesi gösterilmiyor."
+  },
+  "msgKapali": {
+    "message": "AfuDM uzantısı kapalı. Açmak için uzantı simgesine tıkla."
+  },
+  "msgUzantiAcildi": {
+    "message": "Uzantı açıldı."
+  },
+  "msgUzantiKapandi": {
+    "message": "Uzantı kapatıldı."
+  },
+  "labelPanelKonum": {
+    "message": "Video düğmesinin yeri"
+  },
+  "konumUstSag": {
+    "message": "Videonun üstünde, sağda"
+  },
+  "konumIcUstSag": {
+    "message": "Video içinde, sağ üst"
+  },
+  "konumIcUstSol": {
+    "message": "Video içinde, sol üst"
+  },
+  "konumIcAltSag": {
+    "message": "Video içinde, sağ alt"
+  },
+  "konumIcAltSol": {
+    "message": "Video içinde, sol alt"
+  },
+  "btnKonumSifirla": {
+    "message": "Sürüklenen yeri sıfırla"
+  },
+  "msgKonumKaydedildi": {
+    "message": "Düğme konumu kaydedildi."
+  },
+  "msgKonumSifirlandi": {
+    "message": "Sürüklenen yerler silindi; seçilen konum geçerli."
+  },
+  "msgSurukleIpucu": {
+    "message": "Düğmeyi fareyle sürükleyip istediğin yere bırakabilirsin; o site için hatırlanır."
+  }
+}

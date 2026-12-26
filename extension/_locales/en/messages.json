@@ -1,0 +1,265 @@
+{
+  "handoffRetry": {"message": "AfuDM could not receive the download. Retry from the extension menu."},
+  "handoffUnavailable": {"message": "AfuDM is closed. Click to open it."},
+  "handoffTimeout": {"message": "AfuDM did not respond. Please retry."},
+  "handoffRejected": {"message": "AfuDM rejected the request. Retry from the extension menu."},
+  "handoffServer": {"message": "AfuDM could not add the download. Please retry."},
+  "appName": {
+    "message": "AfuDM link catcher"
+  },
+  "appDesc": {
+    "message": "Sends browser downloads and page videos to AfuDM."
+  },
+  "actionTitle": {
+    "message": "AfuDM"
+  },
+  "stateConnecting": {
+    "message": "connecting"
+  },
+  "stateRunning": {
+    "message": "AfuDM running · 127.0.0.1:$PORT$",
+    "placeholders": {
+      "port": {
+        "content": "$1"
+      }
+    }
+  },
+  "stateOff": {
+    "message": "AfuDM is closed"
+  },
+  "labelUrl": {
+    "message": "Link"
+  },
+  "qBest": {
+    "message": "Best quality"
+  },
+  "q1080": {
+    "message": "1080p"
+  },
+  "q720": {
+    "message": "720p"
+  },
+  "qAudio": {
+    "message": "Audio only (mp3)"
+  },
+  "btnDownload": {
+    "message": "Download"
+  },
+  "btnGet": {
+    "message": "Get"
+  },
+  "labelMedia": {
+    "message": "Media found on this page"
+  },
+  "connSettings": {
+    "message": "Connection settings"
+  },
+  "labelPort": {
+    "message": "Port"
+  },
+  "labelToken": {
+    "message": "Key (inside data/api_endpoint.json)"
+  },
+  "labelMinSize": {
+    "message": "Smallest download to take over (MB)"
+  },
+  "optTakeover": {
+    "message": "Let AfuDM take over browser downloads"
+  },
+  "btnPair": {
+    "message": "Auto connect"
+  },
+  "btnSave": {
+    "message": "Save settings"
+  },
+  "msgQueued": {
+    "message": "Added to the AfuDM queue."
+  },
+  "msgAddFailed": {
+    "message": "could not be added"
+  },
+  "menuLink": {
+    "message": "Download with AfuDM"
+  },
+  "menuPageVideo": {
+    "message": "Download this page's video with AfuDM"
+  },
+  "menuSelection": {
+    "message": "Download selected links with AfuDM"
+  },
+  "menuGrabberPage": {
+    "message": "Send page links to AfuDM LinkGrabber"
+  },
+  "menuGrabberSelection": {
+    "message": "Send selected links to AfuDM LinkGrabber"
+  },
+  "msgGrabberSent": {
+    "message": "$count$ links sent to the AfuDM LinkGrabber panel",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "msgToastSent": {
+    "message": "$count$ links sent to AfuDM",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "msgToastSingle": {
+    "message": "Download sent to AfuDM"
+  },
+  "notifyResumed": {
+    "message": "AfuDM is continuing the download."
+  },
+  "notifyHandoffFailed": {
+    "message": "Could not hand off to AfuDM: "
+  },
+  "notifyNotRunning": {
+    "message": "AfuDM is not running. Open the app and try again."
+  },
+  "notifyNoAddress": {
+    "message": "No downloadable address found."
+  },
+  "notifyAddFailed": {
+    "message": "Could not add: "
+  },
+  "msgTokenEmpty": {
+    "message": "Key is empty. In AfuDM press Settings > Pair the extension and click \"Auto connect\", or paste the key from data/api_endpoint.json below."
+  },
+  "msgNoUrl": {
+    "message": "Enter a link first."
+  },
+  "msgSaved": {
+    "message": "Settings saved."
+  },
+  "msgPaired": {
+    "message": "Connected. AfuDM now takes over browser downloads."
+  },
+  "msgPairClosed": {
+    "message": "Pairing is closed — press Settings > Pair the extension in AfuDM, then try again."
+  },
+  "msgNoResponse": {
+    "message": "AfuDM did not respond ($CODE$)",
+    "placeholders": {
+      "code": {
+        "content": "$1"
+      }
+    }
+  },
+  "optCookies": {
+    "message": "Send session cookies (sites that require login)"
+  },
+  "vpDownload": {
+    "message": "Download with AfuDM"
+  },
+  "vpSearching": {
+    "message": "Looking for qualities…"
+  },
+  "vpNone": {
+    "message": "No downloadable video found on this page."
+  },
+  "vpNoneProtected": {
+    "message": "The player's quality list is protected — couldn't read it."
+  },
+  "vpNoneNoQuality": {
+    "message": "Found a video stream, but its quality list came back empty."
+  },
+  "vpNoneFiltered": {
+    "message": "Only small files/interface sounds here — no video."
+  },
+  "vpNoneUnknownSite": {
+    "message": "AfuDM doesn't recognise this site."
+  },
+  "vpNoneNotStarted": {
+    "message": "No video request seen yet. Start the video and try again."
+  },
+  "vpDrm": {
+    "message": "This video is DRM protected (Widevine). An encrypted stream cannot be downloaded by any means."
+  },
+  "vpAudio": {
+    "message": "Audio only"
+  },
+  "vpFile": {
+    "message": "File"
+  },
+  "vpStream": {
+    "message": "single quality"
+  },
+  "vpSending": {
+    "message": "Sending to AfuDM…"
+  },
+  "optVideoPanel": {
+    "message": "Show a download button on playing videos"
+  },
+  "btnQualities": {
+    "message": "Qualities"
+  },
+  "msgProbing": {
+    "message": "Fetching qualities…"
+  },
+  "msgNoQualities": {
+    "message": "No video quality found at this address."
+  },
+  "msgQualities": {
+    "message": "Found $COUNT$ resolutions.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "msgPending": {
+    "message": "Pick the folder in the AfuDM window."
+  },
+  "optUzantiAcik": {
+    "message": "AfuDM extension on"
+  },
+  "msgKapaliNot": {
+    "message": "Extension is off: downloads are not taken over and the video button is hidden."
+  },
+  "msgKapali": {
+    "message": "The AfuDM extension is off. Click the extension icon to turn it on."
+  },
+  "msgUzantiAcildi": {
+    "message": "Extension turned on."
+  },
+  "msgUzantiKapandi": {
+    "message": "Extension turned off."
+  },
+  "labelPanelKonum": {
+    "message": "Video button position"
+  },
+  "konumUstSag": {
+    "message": "Above the video, right"
+  },
+  "konumIcUstSag": {
+    "message": "Inside video, top right"
+  },
+  "konumIcUstSol": {
+    "message": "Inside video, top left"
+  },
+  "konumIcAltSag": {
+    "message": "Inside video, bottom right"
+  },
+  "konumIcAltSol": {
+    "message": "Inside video, bottom left"
+  },
+  "btnKonumSifirla": {
+    "message": "Reset dragged position"
+  },
+  "msgKonumKaydedildi": {
+    "message": "Button position saved."
+  },
+  "msgKonumSifirlandi": {
+    "message": "Dragged positions cleared; the chosen position applies."
+  },
+  "msgSurukleIpucu": {
+    "message": "You can drag the button wherever you like; it is remembered for that site."
+  }
+}
