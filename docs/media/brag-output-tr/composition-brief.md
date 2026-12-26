@@ -10,7 +10,7 @@ AfuDM v2.4.0 için şık ve akıcı bir tanıtım videosu hazırlamak.
 - Süre: 20 saniye
 
 ## Kaynak Materyal
-- Proje kökü: `C:/Users/afuuu/AfuDM`
+- Proje kökü: `C:/Users/kullanici/AfuDM`
 - Ürün adı: AfuDM
 - Slogan: Windows İçin Taşınabilir İndirme Yöneticisi — Dosyalar, Video ve Torrent
 - Görsel Vurgular: Segmentli parça çubuğu, hız ibresi, mobil kumanda paneli

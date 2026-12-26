@@ -14,7 +14,7 @@ Durum: koşu tamam, sonuç **kısmi**. Kritik fark sayısı 57'den **9**'a indi.
 ## Test ortamı (ikinci tur)
 
 - Rust: `rs\app\target\release\AfuDM.exe` geçici klasöre kopyalandı (F3 + Entegrasyon-3 düzeltmeleri dahil güncel derleme). Koşu sırasında kaynak exe yeniden derlenmedi.
-- Python: `C:\Users\afuuu\Desktop\afuproject\AfuDM` kaynağı, veri `AFUDM_DATA_ROOT` ile geçici klasörde, `kaydetme_penceresi=false`.
+- Python: `C:\Users\kullanici\Desktop\afuproject\AfuDM` kaynağı, veri `AFUDM_DATA_ROOT` ile geçici klasörde, `kaydetme_penceresi=false`.
 - `P\data` imzası: koşu sonunda **değişmiş** (`P\data degismedi: False`). Değişen dosya `afudm.db-wal`; yazım test bittikten sonra (03:04:17) da sürdü. Bu, yazımın kullanıcının çalışan AfuDM'inden (PID 29328, 6811) geldiğini gösteriyor; harness Python'un DB yolunu geçici klasöre çevirdiği için yazmış olması beklenmez. Yine de **kesin kanıt yok**. Kullanıcı açısından: test kendi veri klasörüne yazmadı; P\data'ya kendi başına yazan çalışan uygulamanın etkisi.
 - Kullanıcının 6811 AfuDM'i ve 6810 aria2'si yerinde, yanıt veriyor.
 

@@ -1,8 +1,8 @@
 # Test Ekibi T2: Hata testleri (codex)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
 Durum: Python ↔ Rust uyum testi 98 adımda kritik 0 (tests_parity\). Şimdi uyum değil, SAĞLAMLIK test edilecek.
-Çalışma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs
-Python kaynağı (YALNIZ OKU): P = C:\Users\afuuu\Desktop\afuproject\AfuDM
+Çalışma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs
+Python kaynağı (YALNIZ OKU): P = C:\Users\kullanici\Desktop\afuproject\AfuDM
 
 ## ÇALIŞACAĞIN DOSYALAR
 - tests_hata\ (yeni klasör): test betikleri, README

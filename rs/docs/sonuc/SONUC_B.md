@@ -48,8 +48,8 @@ Aşağıdaki çıktılar doğrulama betiği tarafından eklenir. Son komutların
    Compiling thiserror-impl v2.0.21
    Compiling serde_derive v1.0.229
    Compiling rusqlite v0.37.0
-   Compiling afudm-types v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-types)
-   Compiling afudm-db v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db)
+   Compiling afudm-types v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-types)
+   Compiling afudm-db v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db)
 error[E0308]: `?` operator has incompatible types
    --> crates\afudm-db\src\store.rs:179:21
     |

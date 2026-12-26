@@ -8,7 +8,7 @@
 
 **Tech Stack:** Rust workspace, SQLite Store, aria2 RPC, Tauri web UI.
 
-**Spec:** `C:/Users/afuuu/Desktop/afuproject/_gorev/2026-11-16/GOREV_AFUDM_ANINDA_TEPKI.md`
+**Spec:** `C:/Users/kullanici/Desktop/afuproject/_gorev/2026-11-16/GOREV_AFUDM_ANINDA_TEPKI.md`
 
 ## Global Constraints
 

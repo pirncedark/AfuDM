@@ -16,7 +16,7 @@ Yeni exe, eski Python testlerinin HTTP üzerinden çalışan kısmını aynen ge
 Böylece "çalışıyor" iddiası kanıta dayanır.
 
 ## Çalışma yeri
-- Yeni worktree: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs (dal: feat/rust-tauri). Ana ağaca ve kullanıcının commitlenmemiş işine dokunulmaz.
+- Yeni worktree: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs (dal: feat/rust-tauri). Ana ağaca ve kullanıcının commitlenmemiş işine dokunulmaz.
 - Cargo workspace: crates/afudm-db, crates/afudm-engine, crates/afudm-core, crates/afudm-api, crates/afudm-extras, app/ (Tauri).
 - Her ajan YALNIZ kendi crate klasörüne yazar. Ortak tipler crates/afudm-types içindedir; bu crate'i yalnız Claude değiştirir.
 

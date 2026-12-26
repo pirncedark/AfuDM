@@ -1,15 +1,15 @@
 # Ekip C: Çekirdek-1, Kuyruk (codex)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
 
 Amaç: manager.py'nin ekleme, kuyruk, liste ve kontrol kısmı.
 
 ## ÇALIŞACAĞIN DOSYALAR
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\src\queue.rs (tüm todo!() gövdeleri senin)
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\src\queue\ alt modülleri (models.rs, dosya_adi.rs ...); bunları yaratabilirsin.
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\Cargo.toml: yalnız [dependencies] sonuna satır ekle. D ekibi de ekleme yapabilir; var olan satırı değiştirme.
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\src\queue.rs (tüm todo!() gövdeleri senin)
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\src\queue\ alt modülleri (models.rs, dosya_adi.rs ...); bunları yaratabilirsin.
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\Cargo.toml: yalnız [dependencies] sonuna satır ekle. D ekibi de ekleme yapabilir; var olan satırı değiştirme.
 - DOKUNMA: lib.rs, torrent.rs, video.rs, butunluk.rs.
 
-## Python kaynağı. P\core\manager.py (P = C:\Users\afuuu\Desktop\afuproject\AfuDM)
+## Python kaynağı. P\core\manager.py (P = C:\Users\kullanici\Desktop\afuproject\AfuDM)
 📍 Ayar ve mod: start 144, stop 169, hiz_limiti_kb 194, apply_settings 204, set_mode 219, baglanti_ayarla 244, update_settings 286, current_download_dir 320.
 📍 Kaynak inceleme: detect_kind 325, is_supported_source 336, magnet_infohash 348, gecmis_sources 442, find_duplicate 460, guess_name 503, clean_title 507, is_metadata_only 512.
 📍 add_completed_file 519.
@@ -34,4 +34,4 @@ Ortak durum: queue.rs içindeki `pub struct State`'e alan ekle (removed_hashes v
 - Sahte Store ve sahte Aria2 (bellek içi) kullan.
 - Karşılık gelen Python testleri: P\tests\manager_test.py, torrent_fix_regression_test.py, kuyruk_test.py, orphan_remove_test.py, bulk_and_parent_remove_test.py, dosya_adi_test.py, pending_persistence_test.py.
 
-SONUC: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_C.md
+SONUC: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_C.md

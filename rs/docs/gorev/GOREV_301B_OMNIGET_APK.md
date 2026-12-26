@@ -1,7 +1,7 @@
 # 3.0.1-B: OmniGet fikirleri + APK uyum denetimi (codex)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\docs\EKIP_KURALLARI.md ve rs\docs\PLAN_RUST_TAURI.md satır 69-74 (OmniGet bölümü)
-Çalışma dizini (worktree, dal feat/3.0.1): C:\Users\afuuu\Desktop\afuproject\AfuDM_301
-DOKUNMA: C:\Users\afuuu\Desktop\afuproject\AfuDM ve AfuDM_rs klasörleri, kullanıcının AfuDM'i (6810/6811), data\. Pencere açma, emülatör açma.
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs\docs\EKIP_KURALLARI.md ve rs\docs\PLAN_RUST_TAURI.md satır 69-74 (OmniGet bölümü)
+Çalışma dizini (worktree, dal feat/3.0.1): C:\Users\kullanici\Desktop\afuproject\AfuDM_301
+DOKUNMA: C:\Users\kullanici\Desktop\afuproject\AfuDM ve AfuDM_rs klasörleri, kullanıcının AfuDM'i (6810/6811), data\. Pencere açma, emülatör açma.
 Paralelde başka bir codex (3.0.1-A) rs\app\src\yonetim.rs, rs\crates\afudm-extras\src\h\, rs\crates\afudm-api\src\listener.rs ve mobil sayfa üzerinde çalışıyor; o dosyalara DOKUNMA.
 YIKICI GIT YASAK: restore / checkout -- / reset / clean / stash / rebase / amend / push / switch / commit.
 LİSANS: OmniGet GPL-3.0. Kodunu açma, kopyalama, uyarlama yok. Yalnız aşağıdaki fikirleri kendi kodumuzla yaz.

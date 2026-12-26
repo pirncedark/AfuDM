@@ -3,11 +3,11 @@
 Durum: KALDI. `python -B tests_hata\hepsi.py --only bridge` son koşuda KALDI. Kalan iki sayılan satır Rust biçim farkı değil: biri 6b'ye iletildi, diğeri test verisi eksikliği.
 
 ## Yazılan dosyalar
-- `C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\app\src\bridge.rs`
-- `C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\app\src\entegrasyon.rs`
-- `C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\app\src\kopru_h.rs`
-- `C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\tests_hata\scenarios.py` (yalnız `bridge()` ve iki yardımcı sabit/fonksiyon; 6b karşılaştırma mantığına dokunulmadı)
-- `C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\tests_hata\bin\AfuDM_test.exe` yeniden derlenip kopyalandı (verify.py akışı, app\src dışı; 6b bilgilensin).
+- `C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\app\src\bridge.rs`
+- `C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\app\src\entegrasyon.rs`
+- `C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\app\src\kopru_h.rs`
+- `C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\tests_hata\scenarios.py` (yalnız `bridge()` ve iki yardımcı sabit/fonksiyon; 6b karşılaştırma mantığına dokunulmadı)
+- `C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\tests_hata\bin\AfuDM_test.exe` yeniden derlenip kopyalandı (verify.py akışı, app\src dışı; 6b bilgilensin).
 
 Kullanıcının 6810/6811 AfuDM'ine, AfuDM\data'ya ve AfuDM.exe'ye dokunulmadı. Git komutu çalıştırılmadı. Windows kayıt defterine yazan hiçbir test çalıştırılmadı (apply/remove harness'te atlandı).
 

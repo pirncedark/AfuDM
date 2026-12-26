@@ -1,7 +1,7 @@
 # FIX9: PR #122 CI kırmızıları (codex)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
-Repo kökü: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs (dal feat/rust-tauri, PR https://github.com/pirncedark/AfuDM/pull/122)
-YIKICI GIT YASAK: restore / checkout -- / reset / clean / stash / rebase / amend / push / switch / commit. Pencere açma. C:\Users\afuuu\Desktop\afuproject\AfuDM'ye ve kullanıcının AfuDM'ine (6810/6811) DOKUNMA.
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Repo kökü: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs (dal feat/rust-tauri, PR https://github.com/pirncedark/AfuDM/pull/122)
+YIKICI GIT YASAK: restore / checkout -- / reset / clean / stash / rebase / amend / push / switch / commit. Pencere açma. C:\Users\kullanici\Desktop\afuproject\AfuDM'ye ve kullanıcının AfuDM'ine (6810/6811) DOKUNMA.
 
 ## ÇALIŞACAĞIN DOSYALAR
 - rs\crates\afudm-db\src\tests.rs

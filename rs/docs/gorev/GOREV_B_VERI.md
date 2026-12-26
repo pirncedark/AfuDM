@@ -1,13 +1,13 @@
 # Ekip B: Veri (codex)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
 
 Amaç: afudm_types::Store'un rusqlite uygulaması, ayarlar ve doğrulama, yollar, kayıt yeri.
 
 ## ÇALIŞACAĞIN DOSYALAR
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db\Cargo.toml (rusqlite, bundled özelliğiyle)
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db\src\ altında her şey (lib.rs, store.rs, schema.rs, settings.rs, paths.rs, kaydet.rs)
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db\Cargo.toml (rusqlite, bundled özelliğiyle)
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db\src\ altında her şey (lib.rs, store.rs, schema.rs, settings.rs, paths.rs, kaydet.rs)
 
-## Python kaynağı. P = C:\Users\afuuu\Desktop\afuproject\AfuDM
+## Python kaynağı. P = C:\Users\kullanici\Desktop\afuproject\AfuDM
 📍 P\core\db.py (745 satır):
   - Store (353) sınıfının bütün metotları.
   - Şema göçleri _v2…_v10 (179–339) ve _guncelle_sema (339). 2.9.x veritabanı açılınca hiçbir veri kaybolmamalı. Yeni göç EKLEME.
@@ -49,4 +49,4 @@ SqliteStore birden çok iş parçacığından kullanılır (Mutex<Connection> ya
   3. Tablo satır sayılarını Python ile karşılaştır.
   - Asıl dosyayı ASLA açma ya da yazma.
 
-SONUC: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_B.md
+SONUC: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_B.md

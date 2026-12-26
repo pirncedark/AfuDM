@@ -1,6 +1,6 @@
 //! Ekipler arasi ortak sozlesme. YALNIZ Claude (orkestra) degistirir.
 //! Satirlar ve yanitlar Python surumuyle birebir ayni JSON'u uretsin diye `Json` ile tasinir.
-//! Her metodun Python karsiligi `C:\Users\afuuu\Desktop\afuproject\AfuDM\` altindaki dosyada,
+//! Her metodun Python karsiligi `C:\Users\kullanici\Desktop\afuproject\AfuDM\` altindaki dosyada,
 //! doc yorumundaki satirdadir.
 
 use std::path::{Path, PathBuf};

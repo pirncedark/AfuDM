@@ -1,11 +1,11 @@
 # R1: Yayın hattını Rust exe'ye çevir (codex)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
-Öneri (T2, uygulanmadı): C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_T2.md satır 231-243 "Release iş akışı önerisi"
-Repo kökü (worktree, dal feat/rust-tauri): C:\Users\afuuu\Desktop\afuproject\AfuDM_rs
-DOKUNMA: C:\Users\afuuu\Desktop\afuproject\AfuDM (kullanıcının ana kopyası), oradaki data\ ve çalışan AfuDM.exe, portlar 6810/6811. Pencere açma.
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Öneri (T2, uygulanmadı): C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_T2.md satır 231-243 "Release iş akışı önerisi"
+Repo kökü (worktree, dal feat/rust-tauri): C:\Users\kullanici\Desktop\afuproject\AfuDM_rs
+DOKUNMA: C:\Users\kullanici\Desktop\afuproject\AfuDM (kullanıcının ana kopyası), oradaki data\ ve çalışan AfuDM.exe, portlar 6810/6811. Pencere açma.
 YIKICI GIT YASAK: restore / checkout -- / reset / clean / stash / rebase / amend / push / switch / commit.
 
-## ÇALIŞACAĞIN DOSYALAR (hepsi C:\Users\afuuu\Desktop\afuproject\AfuDM_rs altında)
+## ÇALIŞACAĞIN DOSYALAR (hepsi C:\Users\kullanici\Desktop\afuproject\AfuDM_rs altında)
 - .github\workflows\release.yml (📍 satır 67-78: pip + PyInstaller; satır 80-84: build_release.ps1; satır 86-96: zip/verify/smoke/checksum)
 - .github\workflows\ci.yml ve .github\workflows\quality-gate.yml (yalnız Rust işi EKLE; Python işlerini silme)
 - scripts\build_release_rust.ps1 (YENİ)

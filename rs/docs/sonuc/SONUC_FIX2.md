@@ -70,7 +70,7 @@ Komutlar (çalışma dizini: AfuDM_rs\rs):
 
 ### cargo build (son satırlar)
 ```
-   Compiling afudm-core v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
+   Compiling afudm-core v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.53s
 BUILD_EXIT=0
 ```
@@ -111,7 +111,7 @@ TEST_EXIT=0
 
 ### cargo clippy -D warnings (son satırlar)
 ```
-    Checking afudm-core v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
+    Checking afudm-core v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.99s
 CLIPPY_EXIT=0
 ```
@@ -173,7 +173,7 @@ TEST_EXIT=0
 ```
 ### cargo clippy -D warnings
 ```
-    Checking afudm-core v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
+    Checking afudm-core v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.03s
 CLIPPY_EXIT=0
 ```

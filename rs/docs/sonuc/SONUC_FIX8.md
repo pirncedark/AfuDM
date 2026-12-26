@@ -23,7 +23,7 @@ Python kaynagi degistirilmedi; kullanici verisi/6810/6811/gercek AfuDM.exe hedef
 Yeni Python fonksiyonu tasinmadi; gorevdeki alti Rust duzeltmesi uygulandi. Kapsamda todo! kalmadi.
 
 ## Python 2.9.x onerisi
-📍 C:/Users/afuuu/Desktop/afuproject/AfuDM/core/manager.py:695: istemcinin filename degerini aria2 out'a vermeden tek guvenli dosya adi bilesenine indir; /, \, :, NUL, . ve .. ile kok disina yazmayi onle. Python dosyasina dokunulmadi.
+📍 C:/Users/kullanici/Desktop/afuproject/AfuDM/core/manager.py:695: istemcinin filename degerini aria2 out'a vermeden tek guvenli dosya adi bilesenine indir; /, \, :, NUL, . ve .. ile kok disina yazmayi onle. Python dosyasina dokunulmadi.
 
 ## Gercek kontrol ciktilari
 Her komut icin cikis kodu ve son 30 satir:
@@ -33,8 +33,8 @@ Her komut icin cikis kodu ve son 30 satir:
 Exit code: 0
 
 ```text
-   Compiling afudm-core v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
-   Compiling afudm-extras v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
+   Compiling afudm-core v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
+   Compiling afudm-extras v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 7.43s
 ```
 
@@ -80,8 +80,8 @@ test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 Exit code: 0
 
 ```text
-    Checking afudm-core v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
-    Checking afudm-extras v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
+    Checking afudm-core v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
+    Checking afudm-extras v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.71s
 ```
 
@@ -90,9 +90,9 @@ Exit code: 0
 Exit code: 0
 
 ```text
-    Checking afudm-core v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
-   Compiling afudm-app v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\app)
-    Checking afudm-extras v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
+    Checking afudm-core v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
+   Compiling afudm-app v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\app)
+    Checking afudm-extras v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.28s
 ```
 

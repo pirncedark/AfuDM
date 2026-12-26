@@ -1,14 +1,14 @@
 # Ekip D2: Video indirme + birleştirme (claude kod ajanı)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
-Çalışma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs
-Python kaynağı (YALNIZ OKU): P = C:\Users\afuuu\Desktop\afuproject\AfuDM
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Çalışma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs
+Python kaynağı (YALNIZ OKU): P = C:\Users\kullanici\Desktop\afuproject\AfuDM
 
 Ekip D torrent tarafını bitirdi; video tarafı yarım kaldı. `video_ekle_ic` hâlâ `todo!()`.
 
 ## ÇALIŞACAĞIN DOSYALAR
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\src\video.rs ve C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\src\video\ alt modülleri
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\Cargo.toml: yalnız [dependencies] sonuna satır ekle
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_D2.md
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\src\video.rs ve C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\src\video\ alt modülleri
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\Cargo.toml: yalnız [dependencies] sonuna satır ekle
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_D2.md
 DOKUNMA: torrent.rs, queue.rs ve bunların alt modülleri (aynı anda Entegrasyon-1 onlarda çalışıyor), lib.rs, butunluk.rs.
 
 ## Python kaynağı

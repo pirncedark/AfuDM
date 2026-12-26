@@ -57,7 +57,7 @@ Son guncelleme: 2026-09-19 (AfuDM v1.6.0 — Video Pro + tamamen yeşil CI/Relea
 IDM yerine gecen, PORTABLE (tek klasor, kopyala-calistir) Windows masaustu
 indirme yoneticisi. Motor: aria2 + yt-dlp.
 
-Konum: `C:\Users\afuuu\AfuDM\`
+Konum: `C:\Users\kullanici\AfuDM\`
 
 ## YENI: AfuDM v1.6.0 — Video Pro YAYINLANDI (tag v1.6.0, 2026-09-19 10:17 UTC)
 v1.5.0 (LinkGrabber + Release Train) da yayınlandı; Video Pro ile video işleri
@@ -79,7 +79,7 @@ gelişmiş ve doğrulanmış seçeneklere kavuştu.
 - Paketlemeden ÖNCE CI'da `engines.indir('aria2c')` çalışmalıdır; `engine/*.exe`
   CI çalışma alanında yoktur.
 - gitleaks sığ klonda commit aralığını bulamaz: checkout için `fetch-depth: 0`
-  gerekir. Gömülü `C:\Users\afuuu\AfuDM` test yolu da `__file__` tabanlı oldu.
+  gerekir. Gömülü `C:\Users\kullanici\AfuDM` test yolu da `__file__` tabanlı oldu.
 - CI konsolu cp1252 olduğundan test job'larında `PYTHONUTF8=1` ve
   `PYTHONIOENCODING=utf-8` gerekir.
 - TUZAK: BOM'suz UTF-8 `.ps1` içindeki ASCII dışı karakter (özellikle uzun tire),
@@ -278,7 +278,7 @@ artik re-fetch yerine bu 'yasayan' metni kullanir (yoksa eski yola duser).
 - [x] `core/` : paths, rpc, daemon, db, trackers, manager, clipboard, **netcheck (YENI)**
 - [x] `video/ytdlp.py`, `api/server.py`, `ui/`, `app.py`, `extension/`
 - [x] `AfuDM.bat` + `kur.bat` + **`AfuDM.exe` (PyInstaller, kok klasorde)**
-- [x] Masaustu kisayolu: `C:\Users\afuuu\Desktop\AfuDM.lnk` -> AfuDM.exe
+- [x] Masaustu kisayolu: `C:\Users\kullanici\Desktop\AfuDM.lnk` -> AfuDM.exe
 - [x] README.md
 - [x] Arayuz TAM TURKCE (ui + uzanti): artik "Tumu" degil **"Tümü"**, "Klasor"
       degil **"Klasör"**, "baglanti" degil **"bağlantı"**...
@@ -509,7 +509,7 @@ Paket icinde yt-dlp/ffmpeg YOKKEN video isi yine de calisti. Sebep:
 `core/paths.py::_bundled_or_system` paket icinde bulamazsa SISTEMDEKINE duser
 ve bu makinede ikisi de PATH'te kurulu:
   yt-dlp -> C:\Program Files\Python311\Scripts\yt-dlp.exe
-  ffmpeg -> C:\Users\afuuu\AppData\Local\Microsoft\WinGet\Links\ffmpeg.exe
+  ffmpeg -> C:\Users\kullanici\AppData\Local\Microsoft\WinGet\Links\ffmpeg.exe
 
 Sorun: Ayarlar "kurulu degil" derken uygulama arkadan sistemdekini calistiriyordu.
 Yaniltici; ustelik PORTABLE vaadini bozuyor (baska makinede surum farkli olur
@@ -856,7 +856,7 @@ kullanicinin ag konumunu klasor agacina ekleyebilmesiydi.
 - Klasor penceresinde **Ag konumu** dugmesi; ag kisayoluna SAG TIK listeden
   cikarir (paylasimdaki dosyalara dokunmaz).
 
-OLCULEN AG DURUMU (kullanicinin evi): modem 192.168.0.1 (Sagemcom), SMB/FTP/
+OLCULEN AG DURUMU (kullanicinin evi): modem 192.168.x.x (Sagemcom), SMB/FTP/
 NetBIOS KAPALI; 192.168.0.x ve 192.168.1.x taramasinda modem + PC disinda
 cihaz YOK (kullanicinin bahsettigi ikinci router su an bagli degil).
 Yani ozellik hazir ama kullanicinin once modem arayuzunden USB paylasimini
@@ -883,7 +883,7 @@ yerden surer, sifre sorulmaz.
 - Ayarlar'da MAC + kopyala + kartin durumu yaziyor.
 
 OLCULEN GERCEK (bu makine): kart "Ethernet 3" (Realtek PCIe GbE),
-MAC 30-9C-23-E0-FF-82, sihirli paket ayari ACIK, ama `powercfg
+MAC 00-00-00-00-00-00, sihirli paket ayari ACIK, ama `powercfg
 -devicequery wake_armed` listesinde ag karti YOK (yalniz klavye/fare).
 Yani uyandirma uykuda denenmeli; gerekirse Aygit Yoneticisi > kart >
 Guc Yonetimi'nden "bu aygitin bilgisayari uyandirmasina izin ver" acilmali.
@@ -1008,8 +1008,8 @@ https://github.com/pirncedark/AfuDM/releases/tag/v1.0.0 — `AfuDM-v1.0.0-win64.
 (19 MB, cekirdek paket), etiket f4875f1. `gh` OAuth girisiyle (keyring) — PAT YOK.
 Yayindan once zip gecici klasore acilip calistirildi: 5 MB indirme tamamlandi,
 data/ paketin icinde olustu. Pakette THIRD_PARTY_NOTICES.md (aria2 GPL-2.0).
-Git kimligi global ayarli DEGIL: commit'ler `git -c user.name=afuuu -c
-user.email=furkanu@gmail.com` ile atiliyor; `git tag -a` bu yuzden patladi,
+Git kimligi global ayarli DEGIL: commit'ler `git -c user.name=kullanici -c
+user.email=pirncedark@users.noreply.github.com` ile atiliyor; `git tag -a` bu yuzden patladi,
 etiketi `gh release create` olusturdu.
 
 ## OZEL BASLIK CUBUGU (2026-09-16)
@@ -1178,7 +1178,7 @@ dosya secici), ui/index.html, ui/app.js, ui/i18n.js, ui/style.css,
 tests/seed_dosya_test.py (YENI, 27 kontrol, ag gerektirmez).
 
 ## CALISTIRMA
-    C:\Users\afuuu\AfuDM\AfuDM.exe       (veya masaustu kisayolu)
+    C:\Users\kullanici\AfuDM\AfuDM.exe       (veya masaustu kisayolu)
     python app.py                        (kaynaktan)
     python tests/smoke.py                (gercek indirme, 17 test)
     python tests/netcheck_test.py        (ag gerektirmez)
@@ -1219,6 +1219,6 @@ Durum: YARIM. Kaynak UI testleri geçti; çalışan EXE kabulü kullanıcıya ay
 - tests/ui_ux_gate_test.py sahte surum_bilgi yanıtı 2.9.1 oldu. Beş yeni test: bekleyen rules_list sırasında tek modal/tek çağrı ve yanıt sonrası kurallar; eksik motor; eksik bridge; gecikmeli sürüm, başarısız API, Ayarlar yeniden açılışında görünür tekrar deneme ve sayfa reload; 640/800/1280 genişlikte rozetin ana Link ekle düğmesini örtmemesi. Marka, sağ alt ve Ayarlar uygulama/uzantı sürümleri kontrol edildi.
 - Güncel testler: python scripts/run_isolated_test.py tests/cli_surum_test.py → 25 kontrol, 0 hata; aynı runner ile ui_ux_gate_test.py → TR 22/22, EN 22/22. TR/EN aynı test kümesinin ayrı koşularıdır. Mevcut runner Google Fonts CSS isteğini yerel boş CSS yanıtıyla izole eder; harici font/ağ başarısı bu testin kabul ölçütü değildir. Kullanıcı data/downloads verisi kullanılmadı.
 - IS1 ile aynı paket: build_out/startup-candidate-latest/AfuDM-v2.9.1-win64-candidate.zip. Bu tur dosya varlığı ve SHA-256 doğrulandı: A22D987DF756E6D4929D341E0949502F844FC96E05EC087D33A1D850A00D9232.
-- Aynı paket EXE: C:/Users/afuuu/Desktop/afuproject/AfuDM/build_out/startup-candidate-latest/package/AfuDM/AfuDM.exe. SHA-256 bu tur doğrulandı: DA9534D23FA6964EA9BDAAFD1243A77874C7798C47C51FF7F3FB21FB4B0210CF. IS1'in gömülü varlık/sürüm doğrulaması yukarıdaki kayıttadır; bu tur yeni paket üretilmedi.
+- Aynı paket EXE: C:/Users/kullanici/Desktop/afuproject/AfuDM/build_out/startup-candidate-latest/package/AfuDM/AfuDM.exe. SHA-256 bu tur doğrulandı: DA9534D23FA6964EA9BDAAFD1243A77874C7798C47C51FF7F3FB21FB4B0210CF. IS1'in gömülü varlık/sürüm doğrulaması yukarıdaki kayıttadır; bu tur yeni paket üretilmedi.
 - Çalışan EXE kabulü BEKLİYOR: kullanıcı aynı EXE'de Ayarlar ve Kuralları yönet açmalı; sağ alt, marka, Ayarlar ve uzantı sürümünü kaydetmeli. Çalışan EXE tam yolu ve hash'i seçili paketle eşleşmeli. Kaynak/headless testleri native EXE'nin çalıştığını veya eski kurulu uygulama kullanılmadığını kanıtlamaz. Kişisel ayar/data silinmedi; push/release yapılmadı.
 - git diff --check → exit 0. Commit denendi ancak sandbox .git/index.lock yazımını Permission denied ile engelledi; commit oluşmadı. Değişen dosyalar yalnız tests/ui_ux_gate_test.py ve docs/DURUM.md.

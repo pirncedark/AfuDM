@@ -1,13 +1,13 @@
 # Entegrasyon-7: T2 tam koşusunda kalan 2 KALDI (bridge, network)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
-Çalışma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs
-Python kaynağı (YALNIZ OKU): P = C:\Users\afuuu\Desktop\afuproject\AfuDM
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Çalışma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs
+Python kaynağı (YALNIZ OKU): P = C:\Users\kullanici\Desktop\afuproject\AfuDM
 Son tam koşu: `python -B tests_hata\hepsi.py` → resources/fuzz/crash GECTI, bridge + network KALDI.
 Raporlar: tests_hata\rapor\bridge_rows.json, tests_hata\rapor\network.json
 
 ## ÇALIŞACAĞIN DOSYALAR
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\tests_hata\scenarios.py, common.py, hepsi.py
-- Uygulamada GERÇEK hata bulursan: yalnız C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\app\src\yonetim.rs ya da crates\ altı, en fazla 30 satır; SONUC'ta ayrıca listele.
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\tests_hata\scenarios.py, common.py, hepsi.py
+- Uygulamada GERÇEK hata bulursan: yalnız C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\app\src\yonetim.rs ya da crates\ altı, en fazla 30 satır; SONUC'ta ayrıca listele.
 - docs\sonuc\SONUC_FIX7.md
 Bu listenin dışındaki dosyaya yazma; başka dosya gerekiyorsa dur ve SONUC'ta sor.
 YIKICI GIT YASAK: restore / checkout -- / reset / clean / stash / rebase / amend / push / switch / commit.

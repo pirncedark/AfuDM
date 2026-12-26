@@ -61,7 +61,7 @@ Torrent testleri: 13 (bencode 4, trackers 4, saglik 5). Video testleri: 2.
     Checking url v2.5.8
     Checking rand_chacha v0.9.0
     Checking rand v0.9.5
-    Checking afudm-core v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
+    Checking afudm-core v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
 error: call to `set_readonly` with argument `false`
    --> crates\afudm-core\src\queue\files.rs:195:17
     = note: `-D clippy::permissions-set-readonly-false` implied by `-D warnings`

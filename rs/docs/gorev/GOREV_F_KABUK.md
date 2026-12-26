@@ -1,13 +1,13 @@
 # Ekip F: Tauri kabuğu (claude kod ajanı)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
 
 Amaç: AfuDM.exe. Tek exe ve tepsi simgesi; pencere yalnız kullanıcı açınca görünür. Boşta uyku hedefi: pencere ve WebView kapalıyken RAM ≤ 60 MB.
 
 ## ÇALIŞACAĞIN DOSYALAR
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\app\ altında her şey: Cargo.toml, build.rs, tauri.conf.json, src\main.rs, src\bridge.rs, src\tray.rs, src\window.rs, src\uyku.rs, icons\
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\app\ altında her şey: Cargo.toml, build.rs, tauri.conf.json, src\main.rs, src\bridge.rs, src\tray.rs, src\window.rs, src\uyku.rs, icons\
 - Kök Cargo.toml'a "app" üyesi eklenmesi gerekiyorsa SONUC'ta iste; ben eklerim. O zamana kadar app\Cargo.toml içine boş bir `[workspace]` bloğu koy ve `cargo build --manifest-path app\Cargo.toml` ile ayrı derle.
 - Arayüz dosyaları:
-  - P\ui\ klasörünü app\ui\ altına KOPYALA (P = C:\Users\afuuu\Desktop\afuproject\AfuDM).
+  - P\ui\ klasörünü app\ui\ altına KOPYALA (P = C:\Users\kullanici\Desktop\afuproject\AfuDM).
   - Kopyada yalnız köprü için gereken en küçük değişikliği yap.
   - Asıl P\ui'ye dokunma.
 
@@ -40,4 +40,4 @@ Amaç: AfuDM.exe. Tek exe ve tepsi simgesi; pencere yalnız kullanıcı açınca
 - Testler headless: /ping ve /snapshot yanıtı + RAM ölçümü (Get-Process).
 - Kullanıcının çalışan AfuDM'i 6811'i tutuyor. Test için başka port kullan (ortam değişkeni AFUDM_PORT, ya da Python'da varsa aynı yöntem).
 
-SONUC: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_F.md
+SONUC: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_F.md

@@ -17,9 +17,11 @@
 <title>AfuDM</title>
 <style>
   :root{
-    --bg:#11151c; --bg2:#171d26; --bg3:#1e2631; --line:#2a3542;
-    --fg:#e6edf5; --dim:#93a3b5; --acc:#4da3ff; --ok:#3ddc84;
-    --warn:#ffb020; --err:#ff5c5c; --r:10px;
+    color-scheme:dark;
+    --bg:#08080A; --bg2:rgba(255,255,255,.12); --bg3:rgba(255,255,255,.17);
+    --bg-bar:rgba(18,18,21,.87); --bg-solid:#121215; --line:rgba(255,200,0,.32);
+    --fg:#F6F4EE; --dim:#B8B2A0; --acc:#FFC800; --acc-light:#FFE066; --acc-dark:#8C6500;
+    --on-acc:#0A0A0A; --ok:#46C98B; --warn:#F5A524; --err:#FF6B6B; --r:10px;
   }
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--fg);
@@ -35,24 +37,25 @@
   .row.sb{justify-content:space-between}
   .grow{flex:1 1 180px;min-width:0}
   label{display:block;font-size:12.5px;color:var(--dim);margin-bottom:4px}
-  input,select,textarea{width:100%;background:var(--bg3);color:var(--fg);
+  input,select,textarea{width:100%;background:var(--bg-bar);color:var(--fg);
        border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit}
+  select option{background:var(--bg-solid);color:var(--fg)}
   input[type=checkbox]{width:auto}
   textarea{min-height:80px;resize:vertical}
   button{background:var(--bg3);color:var(--fg);border:1px solid var(--line);
        border-radius:8px;padding:8px 13px;font:inherit;cursor:pointer}
   button:hover:not(:disabled){border-color:var(--acc)}
-  button.pri{background:var(--acc);border-color:var(--acc);color:#07121f;font-weight:600}
-  button.dan{border-color:#5a2a2a;color:#ffb3b3}
+  button.pri{background:linear-gradient(135deg,var(--acc-light),var(--acc),var(--acc-dark));border-color:transparent;color:var(--on-acc);font-weight:600}
+  button.dan{border-color:rgba(255,107,107,.45);color:#FF8585}
   button:disabled{opacity:.45;cursor:not-allowed}
   .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
   .tabs button{border-radius:20px}
-  .tabs button[aria-selected=true]{background:var(--acc);border-color:var(--acc);color:#07121f}
+  .tabs button[aria-selected=true]{background:linear-gradient(135deg,var(--acc-light),var(--acc),var(--acc-dark));border-color:transparent;color:var(--on-acc);font-weight:600}
   .pill{display:inline-block;padding:2px 8px;border-radius:20px;font-size:11.5px;
         border:1px solid var(--line);color:var(--dim);white-space:nowrap}
-  .pill.ok{color:var(--ok);border-color:#204b33}
-  .pill.err{color:var(--err);border-color:#5a2a2a}
-  .pill.warn{color:var(--warn);border-color:#5a4520}
+  .pill.ok{color:var(--ok);border-color:rgba(70,201,139,.40)}
+  .pill.err{color:#FF8585;border-color:rgba(255,107,107,.45)}
+  .pill.warn{color:var(--warn);border-color:rgba(245,165,36,.45)}
   table{width:100%;border-collapse:collapse;font-size:13px}
   th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);
         vertical-align:middle}
@@ -62,15 +65,15 @@
   .state{padding:22px;text-align:center;color:var(--dim)}
   .state.err{color:var(--err)}
   .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);
-     background:var(--bg3);border:1px solid var(--line);border-radius:10px;
-     padding:10px 16px;max-width:92vw;z-index:50;box-shadow:0 8px 28px #0008}
-  .toast.err{border-color:#5a2a2a;color:#ffb3b3}
-  .toast.ok{border-color:#204b33}
+     background:rgba(18,18,21,.94);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:10px;
+     padding:10px 16px;max-width:92vw;z-index:50;box-shadow:0 8px 28px rgba(0,0,0,.65)}
+  .toast.err{border-color:rgba(255,107,107,.50);color:#FF9999}
+  .toast.ok{border-color:rgba(70,201,139,.50)}
   .hide{display:none !important}
   .mono{font-family:Consolas,"Cascadia Mono",monospace;font-size:12.5px;word-break:break-all}
-  .secret{background:#0e2a18;border:1px solid #2c6b45;border-radius:8px;padding:10px;margin-top:10px}
-  .warnbox{background:#2a2113;border:1px solid #5a4520;border-radius:8px;
-     padding:10px;color:#ffd98a;font-size:12.5px}
+  .secret{background:rgba(70,201,139,.14);border:1px solid rgba(70,201,139,.45);border-radius:8px;padding:10px;margin-top:10px}
+  .warnbox{background:rgba(245,165,36,.14);border:1px solid rgba(245,165,36,.45);border-radius:8px;
+     padding:10px;color:#FFE066;font-size:12.5px}
   .set{border-bottom:1px solid var(--line);padding:10px 0}
   .set:last-child{border-bottom:0}
   .name{display:flex;gap:8px;align-items:center;flex-wrap:wrap}

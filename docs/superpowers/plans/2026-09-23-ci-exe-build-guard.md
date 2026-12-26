@@ -12,9 +12,9 @@
 
 ## Global Constraints
 
-- Work only in `C:/Users/afuuu/Desktop/afuproject/AfuDM-ci` on branch `ci-exe-derleme`.
+- Work only in `C:/Users/kullanici/Desktop/afuproject/AfuDM-ci` on branch `ci-exe-derleme`.
 - Do not merge or create a tag.
-- Do not modify `C:/Users/afuuu/Desktop/afuproject/AfuDM`.
+- Do not modify `C:/Users/kullanici/Desktop/afuproject/AfuDM`.
 - PowerShell scripts must remain ASCII-compatible for Windows PowerShell 5.1.
 - PR title and first body section are English; the body then contains `## Türkçe` and ends with the requested Claude Code attribution.
 

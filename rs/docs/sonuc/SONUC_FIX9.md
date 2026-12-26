@@ -109,7 +109,7 @@ Başarısız testler ve gerçek hata parçaları:
 BASARISIZ  tests/download_window_ui_test.mjs (exit 1)
 AssertionError [ERR_ASSERTION]: Playwright download prompt UI failed
 null !== 0
-at file:///C:/Users/afuuu/Desktop/afuproject/AfuDM_rs/tests/download_window_ui_test.mjs:146:8
+at file:///C:/Users/kullanici/Desktop/afuproject/AfuDM_rs/tests/download_window_ui_test.mjs:146:8
 BASARISIZ  tests/download_window_layout_test.py (exit 1)
 BASARISIZ  tests/ui_startup_test.py (exit 1)
 BASARISIZ  tests/ui_ux_gate_test.py (exit 1)

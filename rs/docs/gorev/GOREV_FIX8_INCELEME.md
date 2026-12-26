@@ -1,7 +1,7 @@
 # FIX8: Claude gözden geçirme bulguları (codex)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
-Çalışma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs
-Python kaynağı (YALNIZ OKU): P = C:\Users\afuuu\Desktop\afuproject\AfuDM
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Çalışma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs
+Python kaynağı (YALNIZ OKU): P = C:\Users\kullanici\Desktop\afuproject\AfuDM
 Paralelde başka bir codex release.yml / scripts\ üzerinde çalışıyor: o dosyalara DOKUNMA.
 YIKICI GIT YASAK: restore / checkout -- / reset / clean / stash / rebase / amend / push / switch / commit.
 Kullanıcının AfuDM'ine (6810/6811), P\data ve AfuDM.exe'ye DOKUNMA. Pencere açma.

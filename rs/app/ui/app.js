@@ -195,7 +195,7 @@ function drawTrace() {
   const y = (v) => h - 6 - (v / peak) * (h - 16);
 
   // zemin izgarasi: iki sessiz cizgi
-  ctx.strokeStyle = "#1f2733";
+  ctx.strokeStyle = "rgba(255, 200, 0, 0.14)";
   ctx.lineWidth = 1;
   [0.34, 0.67].forEach((f) => {
     ctx.beginPath();
@@ -210,14 +210,14 @@ function drawTrace() {
   ctx.lineTo(w, h);
   ctx.closePath();
   const fill = ctx.createLinearGradient(0, 0, 0, h);
-  fill.addColorStop(0, "#5b9dff3d");
-  fill.addColorStop(1, "#5b9dff00");
+  fill.addColorStop(0, "rgba(255, 200, 0, 0.24)");
+  fill.addColorStop(1, "rgba(255, 200, 0, 0)");
   ctx.fillStyle = fill;
   ctx.fill();
 
   ctx.beginPath();
   state.trace.forEach((v, i) => (i ? ctx.lineTo(i * step, y(v)) : ctx.moveTo(0, y(v))));
-  ctx.strokeStyle = "#5b9dff";
+  ctx.strokeStyle = "#FFC800";
   ctx.lineWidth = 1.5;
   ctx.stroke();
 }
@@ -692,8 +692,8 @@ async function tick(isManual = false) {
       if (engineOfflineSince === null) engineOfflineSince = Date.now();
       const engineBusy = Date.now() - engineOfflineSince < 15000;
       $("engineDot").className = "dot" + (engineBusy ? " busy" : "");
-      $("engineDot").style.backgroundColor = engineBusy ? "#eab308" : "";
-      $("engineText").style.color = engineBusy ? "#eab308" : "";
+      $("engineDot").style.backgroundColor = engineBusy ? "#F5A524" : "";
+      $("engineText").style.color = engineBusy ? "#F5A524" : "";
       $("engineText").textContent = engineBusy ? t("engine.busy") : t("engine.stopped");
       if ($("engineRetry")) $("engineRetry").style.display = engineBusy ? "none" : "inline-block";
       if (!engineBusy && !engineAutoRestartRequested) {

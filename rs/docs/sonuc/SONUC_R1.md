@@ -138,13 +138,13 @@ test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fin
 
 EXIT: 0
 COMMAND: cargo clippy --locked --offline --manifest-path rs/app/Cargo.toml --all-targets -- -D warnings
-    Checking afudm-types v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-types)
-    Checking afudm-engine v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-engine)
-    Checking afudm-db v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db)
-    Checking afudm-core v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
-   Compiling afudm-app v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\app)
-    Checking afudm-api v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-api)
-    Checking afudm-extras v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
+    Checking afudm-types v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-types)
+    Checking afudm-engine v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-engine)
+    Checking afudm-db v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db)
+    Checking afudm-core v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
+   Compiling afudm-app v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\app)
+    Checking afudm-api v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-api)
+    Checking afudm-extras v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 7.88s
 EXIT: 0
 ```
@@ -184,12 +184,12 @@ test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 
 EXIT: 0
 COMMAND: cargo clippy --locked --offline --manifest-path rs/Cargo.toml --all-targets -- -D warnings
-    Checking afudm-types v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-types)
-    Checking afudm-db v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db)
-    Checking afudm-engine v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-engine)
-    Checking afudm-core v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
-    Checking afudm-api v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-api)
-    Checking afudm-extras v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
+    Checking afudm-types v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-types)
+    Checking afudm-db v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db)
+    Checking afudm-engine v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-engine)
+    Checking afudm-core v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
+    Checking afudm-api v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-api)
+    Checking afudm-extras v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.10s
 EXIT: 0
 ```

@@ -68,7 +68,7 @@ Boşta CPU hedefi karşılandı (rs ≤ py). Önceki ölçüm (rs 1.04) izleme d
 - `cargo clippy -p afudm-core -p afudm-extras -p afudm-api --all-targets -- -D warnings`: temiz.
 - `--only bridge`: GECTI. `--only resources`: GECTI.
 
-## 📍 Python düzeltme önerileri (P = C:\Users\afuuu\Desktop\afuproject\AfuDM, değiştirilmedi)
+## 📍 Python düzeltme önerileri (P = C:\Users\kullanici\Desktop\afuproject\AfuDM, değiştirilmedi)
 
 1. `core\manager.py:2616` `self.store.all_downloads()` yok (`core\db.py` Store'da tanımlı değil) → `butunluk_hepsini_tara` her çağrıda AttributeError. Rust birebir aynı hatayı üretiyor. Öneri: `self.store.list(None, 1000000)` + `status == "complete"` ve `kind in ("http","ftp")` filtresi. Karar kullanıcıda; Rust da buna göre değişir.
 2. `core\daemon.py:148` `--save-session-interval=0` ile Python açılışta bitmemiş indirmeleri yeniden eklemiyor → çökme sonrası devam yok. Öneri: Rust'taki `kesilenleri_kurtar` (queue.rs) mantığını Python'a taşımak: açılışta DB'deki `active/waiting/paused` http/torrent satırlarından aria2'de gid'i olmayanları aynı dir/out/seçenekle yeniden ekle; duraklatılmışları duraklat.

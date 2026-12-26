@@ -10,7 +10,7 @@ Create a short, polished launch-style brag video for AfuDM v2.4.0.
 - Duration: 20 seconds
 
 ## Source Material
-- Project root: `C:/Users/afuuu/AfuDM`
+- Project root: `C:/Users/kullanici/AfuDM`
 - Product name: AfuDM
 - Tagline: Portable Download Manager for Windows — Files, Video & Torrents
 - Key visual: Segmented chunk progress bar, live speed meter, mobile companion UI

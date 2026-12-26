@@ -89,7 +89,7 @@
 
   <!-- Security -->
   <g transform="translate(384 632) scale(.9)">
-    <path class="icon" d="M0-74 62-48v48c0 54-35 88-62 100-27-12-62-46-62-100v-48z"/>
+    <path class="icon" d="M0-74 62-48v48c0 54-35 88-62 100-00-00-00-00-00-100v-48z"/>
     <rect class="icon" x="-30" y="-4" width="60" height="54" rx="9"/>
     <path class="icon" d="M-19-4v-15c0-12 8-25 19-25s19 13 19 25v15"/>
     <circle class="dot" cx="0" cy="24" r="6"/>

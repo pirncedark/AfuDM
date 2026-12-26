@@ -1,7 +1,7 @@
 # 3.0.1-A: Ertelenen güvenlik maddeleri (codex)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\docs\EKIP_KURALLARI.md
-Çalışma dizini (worktree, dal feat/3.0.1): C:\Users\afuuu\Desktop\afuproject\AfuDM_301
-DOKUNMA: C:\Users\afuuu\Desktop\afuproject\AfuDM ve AfuDM_rs klasörleri, kullanıcının çalışan AfuDM'i (6810/6811) ve data\ klasörü. Pencere açma.
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs\docs\EKIP_KURALLARI.md
+Çalışma dizini (worktree, dal feat/3.0.1): C:\Users\kullanici\Desktop\afuproject\AfuDM_301
+DOKUNMA: C:\Users\kullanici\Desktop\afuproject\AfuDM ve AfuDM_rs klasörleri, kullanıcının çalışan AfuDM'i (6810/6811) ve data\ klasörü. Pencere açma.
 Paralelde başka bir codex (3.0.1-B) aynı worktree'de crates\afudm-core\src\queue\* ve crates\afudm-engine üzerinde çalışıyor; o dosyalara DOKUNMA.
 YIKICI GIT YASAK: restore / checkout -- / reset / clean / stash / rebase / amend / push / switch / commit.
 

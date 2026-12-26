@@ -1,8 +1,8 @@
 # Ekip F4a ve F4b: Köprünün son kalan komutları (iki claude kod ajanı, paralel)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
-Kalan liste: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_F3.md, "Madde 3 — henüz yok" bölümü
-Çalışma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs
-Python kaynağı (YALNIZ OKU): P = C:\Users\afuuu\Desktop\afuproject\AfuDM; arayüz metotları P\app.py `class Api` içinde.
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Kalan liste: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_F3.md, "Madde 3 — henüz yok" bölümü
+Çalışma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs
+Python kaynağı (YALNIZ OKU): P = C:\Users\kullanici\Desktop\afuproject\AfuDM; arayüz metotları P\app.py `class Api` içinde.
 
 Köprü yapısı: app\src\bridge.rs `dispatch` bilinmeyen adı önce `crate::kopru_g::dispatch`, sonra `crate::kopru_h::dispatch` fonksiyonuna verir. Her ekip YALNIZ kendi dosyasına yazar.
 Yardımcıları (Kabuk, ctx_cagri, s(), hata(), motor_hazir_degil...) bridge.rs'ten kullan. Gerekirse onları `pub(crate)` yap; bridge.rs'te bunun dışında bir şey değiştirme.

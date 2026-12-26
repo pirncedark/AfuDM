@@ -1,9 +1,9 @@
 # Entegrasyon-4: HTTP indirme doğruluğu ve snapshot (claude kod ajanı)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
-Test raporu: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_T1.md (ikinci tur) ve tests_parity\rapor\sonuc_son.json
-Uyum testi: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\tests_parity\uyum_testi.py (README'ye bak)
-Çalışma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs
-Python kaynağı (YALNIZ OKU): P = C:\Users\afuuu\Desktop\afuproject\AfuDM
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Test raporu: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_T1.md (ikinci tur) ve tests_parity\rapor\sonuc_son.json
+Uyum testi: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\tests_parity\uyum_testi.py (README'ye bak)
+Çalışma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs
+Python kaynağı (YALNIZ OKU): P = C:\Users\kullanici\Desktop\afuproject\AfuDM
 
 ## ÇALIŞACAĞIN DOSYALAR
 - crates\afudm-core\src\queue.rs ve queue\ alt modülleri

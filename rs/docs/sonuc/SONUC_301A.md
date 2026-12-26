@@ -43,7 +43,7 @@ Sanal workspace icin bicim kontrolu `rs` icinde `cargo fmt --all --check`, uygul
 
 `cargo test --manifest-path rs/Cargo.toml`
 
-Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301`; EXIT 0
+Calisma dizini: `C:\Users\kullanici\Desktop\afuproject\AfuDM_301`; EXIT 0
 
 ```text
    Doc-tests afudm_core
@@ -90,16 +90,16 @@ test result: ok. 97 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fin
 
 `cargo clippy --manifest-path rs/Cargo.toml --all-targets -- -D warnings`
 
-Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301`; EXIT 0
+Calisma dizini: `C:\Users\kullanici\Desktop\afuproject\AfuDM_301`; EXIT 0
 
 ```text
-    Checking afudm-extras v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\crates\afudm-extras)
+    Checking afudm-extras v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs\crates\afudm-extras)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.98s
 ```
 
 `cargo test --manifest-path rs/app/Cargo.toml`
 
-Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301`; EXIT 0
+Calisma dizini: `C:\Users\kullanici\Desktop\afuproject\AfuDM_301`; EXIT 0
 
 ```text
 test kopru_g::tests::indirme_istegi_torrent_ve_zamanlama ... ok
@@ -136,17 +136,17 @@ test result: ok. 30 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fin
 
 `cargo clippy --manifest-path rs/app/Cargo.toml --all-targets -- -D warnings`
 
-Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301`; EXIT 0
+Calisma dizini: `C:\Users\kullanici\Desktop\afuproject\AfuDM_301`; EXIT 0
 
 ```text
-   Compiling afudm-app v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\app)
-    Checking afudm-extras v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\crates\afudm-extras)
+   Compiling afudm-app v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs\app)
+    Checking afudm-extras v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs\crates\afudm-extras)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.32s
 ```
 
 `cargo fmt --all --check`
 
-Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs`; EXIT 0
+Calisma dizini: `C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs`; EXIT 0
 
 ```text
 (cikti yok)
@@ -154,7 +154,7 @@ Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs`; EXIT 0
 
 `cargo fmt --check`
 
-Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\app`; EXIT 0
+Calisma dizini: `C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs\app`; EXIT 0
 
 ```text
 (cikti yok)
@@ -162,7 +162,7 @@ Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\app`; EXIT 0
 
 `node rs/tests_hata/mobil_301a.test.cjs`
 
-Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301`; EXIT 0
+Calisma dizini: `C:\Users\kullanici\Desktop\afuproject\AfuDM_301`; EXIT 0
 
 ```text
 ✔ QR temizlenir; degis tokus bitmeden kalici token ile API cagrilmaz (2.525ms)
@@ -183,7 +183,7 @@ Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301`; EXIT 0
 
 `python -B rs/tests_hata/verify.py`
 
-Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301`; EXIT 0
+Calisma dizini: `C:\Users\kullanici\Desktop\afuproject\AfuDM_301`; EXIT 0
 
 ```text
 build_feature 0
@@ -197,7 +197,7 @@ format_owned 0
 
 `python -B rs/tests_hata/guvenlik_301a.py`
 
-Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301`; EXIT 0
+Calisma dizini: `C:\Users\kullanici\Desktop\afuproject\AfuDM_301`; EXIT 0
 
 ```text
 QR_LAN: GECTI (kalici token yok; yanlis kod, tek kullanim, yeni kod, API kimligi, kapali yerel esleme)
@@ -206,7 +206,7 @@ CLEANUP: GECTI (yalniz sahip olunan test surecleri)
 
 `python -B rs/tests_hata/hepsi.py --only network`
 
-Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301`; EXIT 0
+Calisma dizini: `C:\Users\kullanici\Desktop\afuproject\AfuDM_301`; EXIT 0
 
 ```text
 READY py API=54053 gate=54056 isolated data
@@ -221,7 +221,7 @@ RESULT network GECTI
 
 `git diff --check`
 
-Calisma dizini: `C:\Users\afuuu\Desktop\afuproject\AfuDM_301`; EXIT 0
+Calisma dizini: `C:\Users\kullanici\Desktop\afuproject\AfuDM_301`; EXIT 0
 
 ```text
 (cikti yok)
@@ -258,18 +258,18 @@ Bu turda yalniz listener.rs ve bu sonuc dosyasi duzenlendi. Baska dosya degisikl
 
 ### cargo test --manifest-path rs\Cargo.toml
 
-Calisma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_301
+Calisma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_301
 EXIT 0
 
 ```text
-cargo.exe :    Compiling afudm-api v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\crates\afudm-api)
+cargo.exe :    Compiling afudm-api v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs\crates\afudm-api)
 At line:11 char:18
 +     $captured = (& cargo @checkArgs 2>&1 | Out-String -Width 4096)
 +                  ~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (   Compiling af...ates\afudm-api):String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
 
-   Compiling afudm-extras v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\crates\afudm-extras)
+   Compiling afudm-extras v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs\crates\afudm-extras)
     Finished `test` profile [unoptimized + debuginfo] target(s) in 8.27s
      Running unittests src\lib.rs (rs\target\debug\deps\afudm_api-60726d629c0f2e4f.exe)
 
@@ -603,25 +603,25 @@ test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; fini
 
 ### cargo clippy --manifest-path rs\Cargo.toml --all-targets -- -D warnings
 
-Calisma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_301
+Calisma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_301
 EXIT 0
 
 ```text
-cargo.exe :     Checking afudm-api v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\crates\afudm-api)
+cargo.exe :     Checking afudm-api v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs\crates\afudm-api)
 At line:11 char:18
 +     $captured = (& cargo @checkArgs 2>&1 | Out-String -Width 4096)
 +                  ~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (    Checking af...ates\afudm-api):String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
 
-    Checking afudm-extras v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\crates\afudm-extras)
+    Checking afudm-extras v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs\crates\afudm-extras)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.62s
 ```
 
 
 ### cargo fmt --manifest-path rs\Cargo.toml --all -- --check
 
-Calisma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_301
+Calisma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_301
 EXIT 0
 
 ```text

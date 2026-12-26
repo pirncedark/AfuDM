@@ -1,13 +1,13 @@
 # Ekip A: Motor (codex)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
 
 Amaç: aria2c sürecini yönetmek, afudm_types::Aria2 JSON-RPC istemcisini yazmak, yt-dlp / ffmpeg / cloudflared motorlarını yönetmek.
 
 ## ÇALIŞACAĞIN DOSYALAR (yalnız bunlar)
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-engine\Cargo.toml
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-engine\src\ altında her şey (lib.rs, daemon.rs, rpc.rs, engines.rs, idle.rs ...)
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-engine\Cargo.toml
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-engine\src\ altında her şey (lib.rs, daemon.rs, rpc.rs, engines.rs, idle.rs ...)
 
-## Python kaynağı (oku, birebir taşı). P = C:\Users\afuuu\Desktop\afuproject\AfuDM
+## Python kaynağı (oku, birebir taşı). P = C:\Users\kullanici\Desktop\afuproject\AfuDM
 📍 P\core\rpc.py (179 satır): class Aria2RPC → `pub struct Aria2Rpc` + `impl afudm_types::Aria2`. _hata_metni (satır 15) aynı kalsın. HTTP için ureq (senkron).
 📍 P\core\daemon.py (329 satır):
   - _args (satır 100): aria2c argümanları BİREBİR aynı olsun. `--auto-save-interval=60` (satır 153) dahil; bu 17 Eki düzeltmesi, kaybolmamalı.
@@ -44,4 +44,4 @@ pub mod engines {
   3. add_uri, tell_status, shutdown sırasıyla çalıştır.
   - Kullanıcının çalışan AfuDM'ine DOKUNMA (portlar 6810, 6811 ve aria2c PID'leri).
 
-SONUC: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_A.md
+SONUC: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_A.md

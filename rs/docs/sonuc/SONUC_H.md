@@ -5,7 +5,7 @@ Dokunulmadi: `extras\src\lib.rs`, `g1\`, `g2\`, `afudm-core`, `afudm-api`, kok `
 Python kaynagi yalniz okundu. Gercek tunel acilmadi; testler sahte surecle calisti.
 
 ## Yazilan dosyalar
-- `C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras\src\h\mod.rs` (router, ortak hata yanitlari)
+- `C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras\src\h\mod.rs` (router, ortak hata yanitlari)
 - `...\src\h\paylasim.rs` (paylasim deposu, Range, /s/ akisi, /share_create, dar sunucu)
 - `...\src\h\tunel.rs` (TunelYoneticisi, surec soyutlamasi, izleyici)
 - `...\src\h\smb.rs` (net share yasam dongusu)

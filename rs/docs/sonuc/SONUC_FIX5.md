@@ -123,7 +123,7 @@ At line:2 char:196
 ### fix5-release.log
 
 ```text
-cargo :    Compiling afudm-app v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\app)
+cargo :    Compiling afudm-app v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\app)
 At line:2 char:127
 + ... TEXITCODE"; cargo build --release --manifest-path app/Cargo.toml *> d ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -136,7 +136,7 @@ At line:2 char:127
 ### fix5-app-clippy.log
 
 ```text
-cargo :    Compiling afudm-app v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\app)
+cargo :    Compiling afudm-app v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\app)
 At line:2 char:304
 + ... og -Tail 3; cargo clippy --manifest-path app/Cargo.toml -- -D warning ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -176,7 +176,7 @@ At line:2 char:304
 [10.5] POST /token/rotate: py=200 rs=200 fark=0
 [10.6] GET /capabilities eski token (401): py=401 rs=401 fark=0
 OZET: adim=98 kritik=0 orta=2 kozmetik=2
-Rapor: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\tests_parity\rapor\sonuc_son.json
+Rapor: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\tests_parity\rapor\sonuc_son.json
 P\data degismedi: False
 P\data imzasi degisen dosyalar: ['data\\afudm.db', 'data\\afudm.db-wal']
 ```
@@ -211,7 +211,7 @@ P\data imzasi degisen dosyalar: ['data\\afudm.db', 'data\\afudm.db-wal']
 [10.5] POST /token/rotate: py=200 rs=200 fark=0
 [10.6] GET /capabilities eski token (401): py=401 rs=401 fark=0
 OZET: adim=98 kritik=0 orta=2 kozmetik=2
-Rapor: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\tests_parity\rapor\sonuc_son.json
+Rapor: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\tests_parity\rapor\sonuc_son.json
 P\data degismedi: False
 P\data imzasi degisen dosyalar: ['data\\afudm.db-wal']
 ```

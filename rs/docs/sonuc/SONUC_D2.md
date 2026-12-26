@@ -135,9 +135,9 @@ test result: ok. 83 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; fin
 
 ### cargo clippy -p afudm-core --all-targets -- -D warnings (son 30 satir)
 ```
-    Checking afudm-types v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-types)
-    Checking afudm-db v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db)
-    Checking afudm-core v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
+    Checking afudm-types v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-types)
+    Checking afudm-db v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db)
+    Checking afudm-core v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 8.76s
 ```
 (Son calistirmada butunluk.rs'deki 3 lint de kapanmis; clippy temiz.)

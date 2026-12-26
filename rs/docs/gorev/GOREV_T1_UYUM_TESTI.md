@@ -1,8 +1,8 @@
 # Test Ekibi T1: Python ↔ Rust kara kutu uyum testi (claude kod ajanı)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
-API sözleşmesi: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\API_SOZLESME.md
-Çalışma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs
-Python kaynağı (YALNIZ OKU, ÇALIŞTIRILABİLİR): P = C:\Users\afuuu\Desktop\afuproject\AfuDM
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+API sözleşmesi: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\API_SOZLESME.md
+Çalışma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs
+Python kaynağı (YALNIZ OKU, ÇALIŞTIRILABİLİR): P = C:\Users\kullanici\Desktop\afuproject\AfuDM
 
 Amaç: Aynı HTTP istek dizisini hem eski Python AfuDM'e hem yeni Rust AfuDM.exe'ye gönder. Yanıtların biçimini karşılaştır: alan adları, tipleri, durum kodları, hata gövdeleri. Farkları raporla. "Çalışıyor" iddiası bu teste dayanacak.
 

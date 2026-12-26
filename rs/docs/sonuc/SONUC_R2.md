@@ -21,7 +21,7 @@ Durum: ISTENEN YEREL PROVA GECTI. 2026-10-18.
 
 ## Yontem ve sinirlar
 
-Guncelleyici kaynagi C:/Users/afuuu/Desktop/afuproject/AfuDM/core/guncelleme.py yalniz okundu/import edildi. Kaynak surumu 2.9.6; T2 yontemindeki gibi yalniz izole helper icinde SURUM=2.9.8 kullanildi. Izinli indirme oneki yalniz helper icinde loopback sunucusuna yoneltildi. Gercek kontrol/indirme/SHA/acma/hazir/uygulama kodu kullanildi. Gecici PowerShell scriptine yalniz yeniden acmayi yakalayan Start-Process fonksiyonu eklendi; asil kopyalama/yedekleme mantigi calisti.
+Guncelleyici kaynagi C:/Users/kullanici/Desktop/afuproject/AfuDM/core/guncelleme.py yalniz okundu/import edildi. Kaynak surumu 2.9.6; T2 yontemindeki gibi yalniz izole helper icinde SURUM=2.9.8 kullanildi. Izinli indirme oneki yalniz helper icinde loopback sunucusuna yoneltildi. Gercek kontrol/indirme/SHA/acma/hazir/uygulama kodu kullanildi. Gecici PowerShell scriptine yalniz yeniden acmayi yakalayan Start-Process fonksiyonu eklendi; asil kopyalama/yedekleme mantigi calisti.
 
 Kullanicinin AfuDM kopyasina yazilmadi, orada test/derleme yapilmadi. DB yalniz fiziksel kopyalandi, SQLite gecici kopyaya baglandi. Pencere acilmadi. Uretim EXE'si calistirilmadi. Mevcut migration testi gecici test EXE'sini --t2-migrate-only ile gizli calistirdi. rs/tests_hata/bin/ dosyalarina yazilmadi; arka plan testi durdurulmadi. Korunan 6810/6811 portlarina baglanilmadi; sahte sunucu 127.0.0.1:58067 kullandi. Yasak git komutlari kullanilmadi.
 
@@ -48,12 +48,12 @@ Smoke YAPI dogrulamasidir; uretim UI/runtime testi veya temiz Windows/WebView2 o
 ```text
 COMMAND: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build_release_rust.ps1 -Tag v3.0.0 -Offline
 version gate: 3.0.0 ['3.0.0', '3.0.0', '3.0.0']
-   Compiling afudm-app v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\app)
-   Compiling afudm-core v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
-   Compiling afudm-extras v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
+   Compiling afudm-app v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\app)
+   Compiling afudm-core v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
+   Compiling afudm-extras v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
     Finished `release` profile [optimized] target(s) in 2m 48s
-Rust paket hazir: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\build_out\paket\AfuDM
-Rust zip hazir: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip
+Rust paket hazir: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\build_out\paket\AfuDM
+Rust zip hazir: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip
 
 EXIT: 0
 ```
@@ -61,8 +61,8 @@ EXIT: 0
 ## Verify
 
 ```text
-COMMAND: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify_release.ps1 C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip -PackageType Rust
-verify OK: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip (7,9 MB), gerekli dosyalar mevcut
+COMMAND: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify_release.ps1 C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip -PackageType Rust
+verify OK: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip (7,9 MB), gerekli dosyalar mevcut
 dosya sayisi: 16
 
 EXIT: 0
@@ -71,10 +71,10 @@ EXIT: 0
 ## Smoke
 
 ```text
-COMMAND: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/smoke_test.ps1 C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip -PackageType Rust
-verify OK: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip (7,9 MB), gerekli dosyalar mevcut
+COMMAND: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/smoke_test.ps1 C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip -PackageType Rust
+verify OK: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip (7,9 MB), gerekli dosyalar mevcut
 dosya sayisi: 16
-smoke OK (yapi): C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip Rust paketi dogrulandi; EXE baslatilmadi
+smoke OK (yapi): C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip Rust paketi dogrulandi; EXE baslatilmadi
 
 EXIT: 0
 ```
@@ -82,7 +82,7 @@ EXIT: 0
 ## Eski guncelleyici
 
 ```text
-COMMAND: "C:\Program Files\Python311\python.exe" -B rs/tests_hata/upgrade.py --release-zip C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip --output-dir C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\build_out\r2-evidence-20261018-131421
+COMMAND: "C:\Program Files\Python311\python.exe" -B rs/tests_hata/upgrade.py --release-zip C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\build_out\AfuDM-v3.0.0-win64.zip --output-dir C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\build_out\r2-evidence-20261018-131421
 MIGRATION GECTI
 UPDATER GECTI
 
@@ -112,7 +112,7 @@ ZIP EXE ProductVersion=3.0.0; FileVersion=3.0.0
     },
     "download": {
       "ok": true,
-      "yol": "C:\\Users\\afuuu\\AppData\\Local\\Temp\\afudm_t2_update_e69g8075\\upgrade\\data\\guncelleme\\yeni\\AfuDM"
+      "yol": "C:\\Users\\kullanici\\AppData\\Local\\Temp\\afudm_t2_update_e69g8075\\upgrade\\data\\guncelleme\\yeni\\AfuDM"
     },
     "ready": true,
     "apply": {

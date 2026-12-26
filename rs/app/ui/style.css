@@ -2,32 +2,42 @@
    Cevrimdisi calisir: sadece Windows'ta kurulu yazi tipleri kullanilir. */
 
 :root {
-  --bg: #14181f;
-  --bg-deep: #0f131a;
-  --surface: #1c222c;
-  --surface-2: #232b37;
-  --bg-hover: #1e2631;
-  --line: #2a3340;
-  --line-soft: #222a35;
-  --text: #e6eaf0;
-  --muted: #8a97a8;
-  --dim: #616e80;
+  color-scheme: dark;
+  --bg: #08080A;
+  --bg-deep: rgba(18, 18, 21, 0.87);
+  --bg-solid: #121215;
+  --surface: rgba(255, 255, 255, 0.12);
+  --surface-2: rgba(255, 255, 255, 0.17);
+  --surface-float: rgba(18, 18, 21, 0.94);
+  --bg-hover: rgba(255, 255, 255, 0.10);
+  --line: rgba(255, 200, 0, 0.32);
+  --line-soft: rgba(255, 200, 0, 0.16);
+  --text: #F6F4EE;
+  --muted: #B8B2A0;
+  --dim: #A39D8D;
+  --on-accent: #0A0A0A;
 
-  --dl: #5b9dff;        /* indirme */
-  --dl-soft: #5b9dff2e;
-  --seed: #a78bfa;      /* paylasim / seed */
-  --seed-soft: #a78bfa2e;
-  --hold: #f6c445;      /* durdurulmus / zamanlanmis */
-  --hold-soft: #f6c4452e;
-  --err: #f2678a;       /* hata */
-  --warn: #f59e0b;      /* uyari */
-  --done: #46c98b;      /* tamamlandi */
-  --done-soft: #46c98b2e;
+  --dl: #FFC800;        /* indirme */
+  --dl-soft: rgba(255, 200, 0, 0.18);
+  --seed: #FFE066;      /* paylasim / seed */
+  --seed-soft: rgba(255, 224, 102, 0.18);
+  --hold: #F5A524;      /* durdurulmus / zamanlanmis */
+  --hold-soft: rgba(245, 165, 36, 0.18);
+  --err: #FF6B6B;       /* hata */
+  --err-soft: rgba(255, 107, 107, 0.14);
+  --warn: #F5A524;      /* uyari */
+  --done: #46C98B;      /* tamamlandi */
+  --done-soft: rgba(70, 201, 139, 0.18);
+
+  --accent: var(--dl);
+  --error: var(--err);
+  --text-muted: var(--muted);
+  --border: var(--line);
 
   --mono: "Cascadia Mono", Consolas, "Courier New", monospace;
   --ui: "Inter", system-ui, -apple-system, sans-serif;
   --ui-display: "Outfit", "Inter", sans-serif;
-  --primary-gradient: linear-gradient(135deg, #5b9dff 0%, #a78bfa 100%);
+  --primary-gradient: linear-gradient(135deg, #FFE066, #FFC800, #8C6500);
 
   --rail-w: 180px;
   --trace-h: 78px;
@@ -48,6 +58,7 @@ html, body {
 
 button, input, select { font-family: inherit; font-size: inherit; color: inherit; }
 button { cursor: pointer; }
+select option { background: var(--bg-solid); color: var(--text); }
 
 /* ---------- bant izi (tek carpici unsur) ---------- */
 .trace {
@@ -95,7 +106,7 @@ button { cursor: pointer; }
   right: 14px;
   top: 12px;
   /* Grafigin uzerinde durdugu icin kendi zeminiyle okunur kalir */
-  background: var(--bg-deep);
+  background: var(--bg-solid);
   border: 1px solid var(--line-soft);
   z-index: 2;
   border-radius: 2px;
@@ -140,10 +151,10 @@ button { cursor: pointer; }
   cursor: pointer;
 }
 .wc-btn svg { width: 10px; height: 10px; fill: none; stroke: currentColor; stroke-width: 1; shape-rendering: crispEdges; }
-.wc-btn:hover { background: #ffffff12; color: var(--text); }
-.wc-btn:active { background: #ffffff1c; }
-.wc-close:hover { background: #c42b1c; color: #fff; }
-.wc-close:active { background: #b22a1b; }
+.wc-btn:hover { background: rgba(255, 255, 255, 0.08); color: var(--text); }
+.wc-btn:active { background: rgba(255, 255, 255, 0.14); }
+.wc-close:hover { background: #c42b1c; color: var(--text); }
+.wc-close:active { background: #b22a1b; color: var(--text); }
 .wc-restore { display: none; }
 .buyuk .wc-max { display: none; }
 .buyuk .wc-restore { display: inline; }
@@ -220,8 +231,8 @@ button { cursor: pointer; }
   text-align: left;
   color: var(--muted);
 }
-.filter:hover { background: #ffffff08; color: var(--text); }
-.filter.on { background: #ffffff1a; color: var(--text); border-left-color: var(--dl); }
+.filter:hover { background: rgba(255, 255, 255, 0.06); color: var(--text); }
+.filter.on { background: var(--dl-soft); color: var(--text); border-left-color: var(--dl); }
 .filter .count {
   font-family: var(--mono);
   font-size: 11px;
@@ -270,7 +281,7 @@ button { cursor: pointer; }
 .dir-hint {
   font-family: var(--mono);
   font-size: 10px;
-  color: #4d586a;
+  color: var(--dim);
   line-height: 1.5;
   /* Yol kelime ortasindan kirilmasin: tek satir, sonu ucnokta, tamami title'da */
   white-space: nowrap;
@@ -332,12 +343,12 @@ button { cursor: pointer; }
   font-weight: 500;
   transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
 }
-.btn:hover { background: var(--surface-2); border-color: #35414f; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.btn:hover { background: var(--surface-2); border-color: rgba(255, 200, 0, 0.55); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25); }
 .btn:active { box-shadow: none; }
-.btn.primary { background: var(--primary-gradient); border-color: transparent; color: #fff; font-weight: 600; box-shadow: 0 4px 15px rgba(91, 157, 255, 0.2); }
-.btn.primary:hover { background: linear-gradient(135deg, #74afff 0%, #b8a2fa 100%); box-shadow: 0 6px 20px rgba(91, 157, 255, 0.35); }
+.btn.primary { background: var(--primary-gradient); border-color: transparent; color: var(--on-accent); font-weight: 600; box-shadow: 0 4px 15px rgba(255, 200, 0, 0.22); }
+.btn.primary:hover { background: linear-gradient(135deg, #FFF0A6, #FFD633, #A87A00); box-shadow: 0 6px 20px rgba(255, 200, 0, 0.35); }
 .btn.ghost { background: none; border-color: transparent; color: var(--muted); }
-.btn.ghost:hover { color: var(--text); background: #ffffff0a; }
+.btn.ghost:hover { color: var(--text); background: var(--bg-hover); }
 .btn:disabled { opacity: 0.4; cursor: default; transform: none !important; box-shadow: none !important; }
 .bar .spacer { flex: 1; }
 .bar .btn { flex-shrink: 0; white-space: nowrap; }
@@ -376,20 +387,20 @@ select:focus-visible, button:focus-visible {
   align-items: center;
   gap: 10px;
   padding: 11px 14px;
-  background: rgba(28, 34, 44, 0.7);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
   border-radius: 10px;
   transition: background 0.2s, border-color 0.2s, box-shadow 0.2s;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
   min-width: 0;
 }
 .row:hover {
-  background: rgba(35, 43, 55, 0.85);
-  border-color: rgba(255, 255, 255, 0.1);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  background: var(--surface-2);
+  border-color: var(--line);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
 }
 .row.sel {
-  background: #19263a;
+  background: rgba(255, 200, 0, 0.14);
   border-color: var(--dl);
   box-shadow: 0 0 0 1px var(--dl);
 }
@@ -421,7 +432,7 @@ select:focus-visible, button:focus-visible {
 .row-select-cb {
   width: 15px;
   height: 15px;
-  accent-color: var(--accent, #6366f1);
+  accent-color: var(--accent);
   cursor: pointer;
 }
 .kind {
@@ -437,9 +448,9 @@ select:focus-visible, button:focus-visible {
   letter-spacing: 0.5px;
   flex-shrink: 0;
 }
-.kind.video { color: #ec4899; background: rgba(236, 72, 153, 0.12); border: 1px solid rgba(236, 72, 153, 0.3); }
-.kind.torrent { color: #a855f7; background: rgba(168, 85, 247, 0.12); border: 1px solid rgba(168, 85, 247, 0.3); }
-.kind.http { color: #3b82f6; background: rgba(59, 130, 246, 0.12); border: 1px solid rgba(59, 130, 246, 0.3); }
+.kind.video { color: var(--hold); background: var(--hold-soft); border: 1px solid rgba(245, 165, 36, 0.35); }
+.kind.torrent { color: var(--seed); background: var(--seed-soft); border: 1px solid rgba(255, 224, 102, 0.35); }
+.kind.http { color: var(--dl); background: var(--dl-soft); border: 1px solid var(--line); }
 
 /* segmentli parca cubugu: aria2'nin gercek parca mantigini gosterir */
 .segbar {
@@ -452,12 +463,12 @@ select:focus-visible, button:focus-visible {
   padding: 1px;
 }
 .segbar i { flex: 1; background: rgba(255, 255, 255, 0.08); border-radius: 1px; transition: background 0.2s; }
-.segbar i.f { background: var(--dl); box-shadow: 0 0 5px rgba(91, 157, 255, 0.35); }
+.segbar i.f { background: var(--dl); box-shadow: 0 0 5px rgba(255, 200, 0, 0.35); }
 .segbar i.h { background: var(--dl-soft); }
-.row.paused .segbar i.f { background: var(--hold); box-shadow: 0 0 5px rgba(246, 196, 69, 0.35); }
-.row.error .segbar i.f { background: var(--err); box-shadow: 0 0 5px rgba(242, 103, 138, 0.35); }
+.row.paused .segbar i.f { background: var(--hold); box-shadow: 0 0 5px rgba(245, 165, 36, 0.35); }
+.row.error .segbar i.f { background: var(--err); box-shadow: 0 0 5px rgba(255, 107, 107, 0.35); }
 .row.complete .segbar i.f { background: var(--done); box-shadow: 0 0 5px rgba(70, 201, 139, 0.35); }
-.row.seeding .segbar i.f { background: var(--seed); box-shadow: 0 0 5px rgba(167, 139, 250, 0.35); }
+.row.seeding .segbar i.f { background: var(--seed); box-shadow: 0 0 5px rgba(255, 224, 102, 0.35); }
 
 .num {
   font-family: var(--mono);
@@ -490,12 +501,12 @@ select:focus-visible, button:focus-visible {
   letter-spacing: 0.2px;
   white-space: nowrap;
 }
-.state-badge.active   { color: #5b9dff; background: rgba(91, 157, 255, 0.12); border: 1px solid rgba(91, 157, 255, 0.28); }
-.state-badge.paused   { color: #f6c445; background: rgba(246, 196, 69, 0.12); border: 1px solid rgba(246, 196, 69, 0.28); }
-.state-badge.complete { color: #46c98b; background: rgba(70, 201, 139, 0.12); border: 1px solid rgba(70, 201, 139, 0.28); }
-.state-badge.error    { color: #f2678a; background: rgba(242, 103, 138, 0.12); border: 1px solid rgba(242, 103, 138, 0.28); }
-.state-badge.seeding  { color: #a78bfa; background: rgba(167, 139, 250, 0.12); border: 1px solid rgba(167, 139, 250, 0.28); }
-.state-badge.waiting, .state-badge.scheduled { color: var(--muted); background: rgba(255,255,255,0.05); border: 1px solid var(--line); }
+.state-badge.active   { color: var(--dl); background: var(--dl-soft); border: 1px solid var(--line); }
+.state-badge.paused   { color: var(--hold); background: var(--hold-soft); border: 1px solid rgba(245, 165, 36, 0.35); }
+.state-badge.complete { color: var(--done); background: var(--done-soft); border: 1px solid rgba(70, 201, 139, 0.35); }
+.state-badge.error    { color: #FF8585; background: rgba(255, 107, 107, 0.12); border: 1px solid rgba(255, 107, 107, 0.35); }
+.state-badge.seeding  { color: var(--seed); background: var(--seed-soft); border: 1px solid rgba(255, 224, 102, 0.35); }
+.state-badge.waiting, .state-badge.scheduled { color: var(--muted); background: rgba(255, 255, 255, 0.06); border: 1px solid var(--line-soft); }
 
 .acts {
   display: flex;
@@ -534,48 +545,48 @@ select:focus-visible, button:focus-visible {
   .acts button { padding: 5px 7px; }
   .acts button .lbl { display: none; }
 }
-/* default hover — renksiz butonlar icin mavi */
+/* default hover — renksiz butonlar icin altin vurgu */
 .acts button:hover {
-  background: rgba(59,130,246,0.15);
-  color: #74afff;
-  border-color: rgba(59,130,246,0.4);
-  box-shadow: 0 2px 6px rgba(59,130,246,0.2);
+  background: var(--dl-soft);
+  color: var(--seed);
+  border-color: rgba(255, 200, 0, 0.50);
+  box-shadow: 0 2px 6px rgba(255, 200, 0, 0.22);
 }
 /* silme butonu */
 .acts button[data-act="remove"] {
-  background: rgba(242, 103, 138, 0.08);
-  border-color: rgba(242, 103, 138, 0.22);
-  color: #f2678a;
+  background: rgba(255, 107, 107, 0.12);
+  border-color: rgba(255, 107, 107, 0.30);
+  color: #FF8585;
 }
 .acts button[data-act="remove"]:hover {
-  background: rgba(242, 103, 138, 0.2);
-  color: #ff8fab;
-  border-color: rgba(242, 103, 138, 0.55);
-  box-shadow: 0 2px 8px rgba(242,103,138,0.3);
+  background: rgba(255, 107, 107, 0.22);
+  color: #FFB3B3;
+  border-color: rgba(255, 107, 107, 0.55);
+  box-shadow: 0 2px 8px rgba(255, 107, 107, 0.28);
 }
 /* paylasim butonu */
 .acts button[data-act="network-share"] {
-  background: rgba(167, 139, 250, 0.1);
-  border-color: rgba(167, 139, 250, 0.28);
-  color: #a78bfa;
+  background: var(--seed-soft);
+  border-color: rgba(255, 224, 102, 0.32);
+  color: var(--seed);
 }
 .acts button[data-act="network-share"]:hover {
-  background: rgba(167, 139, 250, 0.2);
-  color: #c4b0ff;
-  border-color: rgba(167, 139, 250, 0.55);
-  box-shadow: 0 2px 8px rgba(167,139,250,0.3);
+  background: rgba(255, 224, 102, 0.24);
+  color: #FFF0A6;
+  border-color: rgba(255, 224, 102, 0.58);
+  box-shadow: 0 2px 8px rgba(255, 224, 102, 0.28);
 }
 /* defender butonu */
 .acts button[data-act="scan"] {
-  background: rgba(70, 201, 139, 0.08);
-  border-color: rgba(70, 201, 139, 0.25);
-  color: #46c98b;
+  background: rgba(70, 201, 139, 0.10);
+  border-color: rgba(70, 201, 139, 0.28);
+  color: var(--done);
 }
 .acts button[data-act="scan"]:hover {
-  background: rgba(70, 201, 139, 0.18);
-  color: #6eedb0;
-  border-color: rgba(70, 201, 139, 0.5);
-  box-shadow: 0 2px 8px rgba(70,201,139,0.25);
+  background: rgba(70, 201, 139, 0.22);
+  color: #7AE3B1;
+  border-color: rgba(70, 201, 139, 0.55);
+  box-shadow: 0 2px 8px rgba(70, 201, 139, 0.25);
 }
 
 .global-model {
@@ -587,7 +598,7 @@ select:focus-visible, button:focus-visible {
   color: var(--dim);
   pointer-events: none;
   z-index: 10;
-  background: rgba(15, 19, 26, 0.85);
+  background: var(--bg-deep);
   padding: 2px 8px;
   border-radius: 4px;
   border: 1px solid var(--line-soft);
@@ -603,13 +614,13 @@ select:focus-visible, button:focus-visible {
   justify-content: center;
   gap: 12px;
   padding: 8px 14px;
-  color: var(--text, #fff);
-  background: rgba(91, 157, 255, .12);
-  border-bottom: 1px solid rgba(91, 157, 255, .28);
+  color: var(--text);
+  background: var(--dl-soft);
+  border-bottom: 1px solid var(--line);
 }
 .guncelleme-serit[hidden] { display: none; }
 .guncelleme-ayar { display: flex; align-items: center; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
-.guncelleme-ayar span { font-size: 12px; color: var(--muted, #aaa); }
+.guncelleme-ayar span { font-size: 12px; color: var(--muted); }
 .adv-accordion {
   background: var(--bg-deep);
   border: 1px solid var(--line-soft);
@@ -734,12 +745,12 @@ select:focus-visible, button:focus-visible {
 }
 .dtab:hover {
   color: var(--text);
-  background: #ffffff0a;
+  background: var(--bg-hover);
 }
 .dtab.active {
   color: var(--dl);
-  background: #19263a;
-  border-color: #274063;
+  background: var(--dl-soft);
+  border-color: var(--line);
   font-weight: 600;
 }
 .drawer-body { flex: 1; overflow: auto; padding: 10px 14px 14px; position: relative; }
@@ -760,7 +771,7 @@ select:focus-visible, button:focus-visible {
 }
 .dpanel-logs .log-row {
   padding: 3px 0;
-  border-bottom: 1px solid #ffffff08;
+  border-bottom: 1px solid var(--line-soft);
 }
 .dpanel-logs .log-time { color: var(--dim); margin-right: 8px; }
 .dpanel-logs .log-level { font-weight: 600; margin-right: 8px; }
@@ -801,7 +812,7 @@ select:focus-visible, button:focus-visible {
 .veil {
   position: fixed;
   inset: 0;
-  background: rgba(10, 13, 18, 0.6);
+  background: rgba(8, 8, 10, 0.72);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   display: none;
@@ -815,16 +826,16 @@ select:focus-visible, button:focus-visible {
 .veil.open, .veil.on { display: flex; opacity: 1; }
 
 .sheet, .modal {
-  background: rgba(28, 34, 44, 0.85);
+  background: var(--bg-deep);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--line);
   border-radius: 12px;
   width: 560px;
   max-width: 100%;
   max-height: 100%;
   overflow: auto;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
   transform: translateY(10px);
   transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
@@ -859,8 +870,8 @@ select:focus-visible, button:focus-visible {
   line-height: 1;
   cursor: pointer;
 }
-.modal-close:hover { background: #c42b1c; color: #fff; }
-.modal-close:active { background: #b22a1b; }
+.modal-close:hover { background: #c42b1c; color: var(--text); }
+.modal-close:active { background: #b22a1b; color: var(--text); }
 .modal-body { padding: 16px 18px; }
 .share-select { width: 100%; margin-bottom: 20px; }
 .share-list {
@@ -935,8 +946,8 @@ input, textarea, code, .kv, .row-title, .kay-url, .hint, .err-note { user-select
    kapatildigi icin (AreDefaultContextMenusEnabled = debug) menuyu biz ciziyoruz. */
 .ctx {
   position: fixed; z-index: 90; min-width: 210px; max-width: 420px; padding: 4px 0;
-  background: var(--surface); border: 1px solid var(--line); border-radius: 7px;
-  box-shadow: 0 10px 28px #000a; font-size: 12.5px; user-select: none;
+  background: var(--surface-float); backdrop-filter: blur(16px); border: 1px solid var(--line); border-radius: 7px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.65); font-size: 12.5px; user-select: none;
 }
 .ctx[hidden] { display: none; }
 .ctx button {
@@ -985,7 +996,7 @@ input, textarea, code, .kv, .row-title, .kay-url, .hint, .err-note { user-select
 .chr-adimlar li.calisiyor { color: var(--text); }
 .chr-adimlar li.calisiyor i { border-color: var(--dl); border-top-color: transparent; animation: chr-don 0.8s linear infinite; }
 .chr-adimlar li.tamam { color: var(--text); }
-.chr-adimlar li.tamam i { border-color: var(--done); background: var(--done); color: #07140d; }
+.chr-adimlar li.tamam i { border-color: var(--done); background: var(--done); color: var(--on-accent); }
 .chr-adimlar li.tamam i::after { content: "✓"; font-weight: 700; }
 .chr-adimlar li.hata { color: var(--err); }
 .chr-adimlar li.hata i { border-color: var(--err); color: var(--err); }
@@ -1013,7 +1024,7 @@ input, textarea, code, .kv, .row-title, .kay-url, .hint, .err-note { user-select
 
 /* Telefondan baglan: QR + aciklama yan yana */
 .telefon-qr { display: flex; align-items: center; gap: 14px; margin-top: 10px; }
-.telefon-qr img { width: 132px; height: 132px; border-radius: 6px; background: #e6eaf0; }
+.telefon-qr img { width: 132px; height: 132px; border-radius: 6px; background: var(--text); }
 .telefon-qr img[src=""] { display: none; }
 .telefon-qr .hint { flex: 1; }
 
@@ -1069,7 +1080,8 @@ input, textarea, code, .kv, .row-title, .kay-url, .hint, .err-note { user-select
   position: fixed;
   right: 16px;
   bottom: 16px;
-  background: var(--surface-2);
+  background: var(--surface-float);
+  backdrop-filter: blur(16px);
   border: 1px solid var(--line);
   border-left: 2px solid var(--dl);
   border-radius: 3px;

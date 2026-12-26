@@ -5,22 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AfuDM — İndirme</title>
   <style>
-    :root { color-scheme: dark; font: 14px "Segoe UI", sans-serif; background:#14181f; color:#eef1f7; }
+    :root {
+      color-scheme: dark; font: 14px "Segoe UI", sans-serif;
+      --bg: #08080A; --bg-solid: #121215;
+      --surface: rgba(255, 255, 255, 0.12); --surface-2: rgba(255, 255, 255, 0.17);
+      --line: rgba(255, 200, 0, 0.32);
+      --text: #F6F4EE; --muted: #B8B2A0;
+      --dl: #FFC800; --dl-light: #FFE066; --dl-dark: #8C6500; --on-accent: #0A0A0A;
+      --err: #FF6B6B; --primary-gradient: linear-gradient(135deg, #FFE066, #FFC800, #8C6500);
+      background: var(--bg); color: var(--text);
+    }
     body { margin:0; padding:16px; height:100vh; box-sizing:border-box; display:flex; flex-direction:column; overflow:hidden; }
     h1 { font-size:18px; margin:0 0 10px; }
-    #url { color:#aeb8c8; overflow-wrap:anywhere; max-height:40px; overflow:hidden; margin-bottom:10px; }
-    label { display:block; color:#c5ccda; margin:8px 0 4px; }
-    input, select { box-sizing:border-box; width:100%; padding:8px 10px; border:1px solid #394252; border-radius:7px; background:#1c222c; color:#fff; }
+    #url { color:var(--muted); overflow-wrap:anywhere; max-height:40px; overflow:hidden; margin-bottom:10px; }
+    label { display:block; color:var(--muted); margin:8px 0 4px; }
+    input, select { box-sizing:border-box; width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:7px; background:var(--surface); color:var(--text); }
+    select option { background:var(--bg-solid); color:var(--text); }
     .row { display:flex; gap:8px; }
     .row input, select { flex:1; min-width:0; }
-    #resetFolder { background:none; padding:4px 0; color:#aebfea; font-size:12px; margin-bottom:4px; cursor:pointer; }
-    button { border:0; border-radius:7px; padding:8px 14px; color:#fff; background:#303949; cursor:pointer; }
-    button.primary { background:#5579d7; font-weight:600; }
+    #resetFolder { background:none; border:0; padding:4px 0; color:var(--dl-light); font-size:12px; margin-bottom:4px; cursor:pointer; }
+    button { border:1px solid var(--line); border-radius:7px; padding:8px 14px; color:var(--text); background:var(--surface); cursor:pointer; }
+    button:hover { background:var(--surface-2); }
+    button.primary { background:var(--primary-gradient); border-color:transparent; color:var(--on-accent); font-weight:600; }
+    button:focus-visible, input:focus-visible, select:focus-visible { outline:2px solid var(--dl); outline-offset:1px; }
+    progress { accent-color:var(--dl); }
     [hidden] { display:none !important; }
     #confirmPane, #progressPane { flex:1; min-height:0; display:flex; flex-direction:column; overflow-y:auto; }
     #confirmPane > *, #progressPane > * { flex-shrink:0; }
     .actions { display:flex; justify-content:flex-end; flex-wrap:wrap; gap:8px; margin-top:auto; padding-top:10px; padding-bottom:4px; }
-    #error { color:#ff9292; min-height:16px; margin-top:6px; }
+    #error { color:var(--err); min-height:16px; margin-top:6px; }
   </style>
 </head>
 <body>

@@ -1,9 +1,9 @@
 # Entegrasyon-3: Uyum testi farklarını kapat (claude kod ajanı)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
-Test raporu: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_T1.md
-Ham sonuç: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\tests_parity\rapor\sonuc_son.json
-Çalışma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs
-Python kaynağı (YALNIZ OKU): P = C:\Users\afuuu\Desktop\afuproject\AfuDM
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Test raporu: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_T1.md
+Ham sonuç: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\tests_parity\rapor\sonuc_son.json
+Çalışma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs
+Python kaynağı (YALNIZ OKU): P = C:\Users\kullanici\Desktop\afuproject\AfuDM
 
 ## ÇALIŞACAĞIN DOSYALAR
 - crates\afudm-api\ (her şey)

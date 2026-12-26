@@ -1,14 +1,14 @@
 # Ekip E: HTTP API (codex)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
 
 Amaç: 127.0.0.1:6811'deki yerel API. Chrome eklentisi ve telefon arayüzü bununla konuşur; istek ve yanıt biçimi BİREBİR aynı olmalı.
 
 ## ÇALIŞACAĞIN DOSYALAR
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-api\Cargo.toml (axum, tokio)
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-api\src\ altında her şey
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\API_SOZLESME.md (yeni dosya): her uç nokta için yöntem, yol, kimlik doğrulama, istek ve yanıt JSON örneği, hata kodları. Python'dan çıkar.
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-api\Cargo.toml (axum, tokio)
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-api\src\ altında her şey
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\API_SOZLESME.md (yeni dosya): her uç nokta için yöntem, yol, kimlik doğrulama, istek ve yanıt JSON örneği, hata kodları. Python'dan çıkar.
 
-## Python kaynağı. P = C:\Users\afuuu\Desktop\afuproject\AfuDM
+## Python kaynağı. P = C:\Users\kullanici\Desktop\afuproject\AfuDM
 📍 P\api\server.py (1195 satır): _Handler sınıfı; do_GET ve do_POST rotaları 247–986. 38 uç nokta:
 /ping /add /add_blob /capabilities /control /dosya /eklenti* /handoff/error /indir /klasorler /linkgrabber /m /pair /peers /probe /reliability/* /renew /rules /s/ /seed* /settings /share_create /show /snapshot /token/rotate /torrent/* /tracker/tara /mode /_listener/*
 📍 Token ve güvenlik (hepsi birebir aynı kalmalı):
@@ -39,4 +39,4 @@ AfuError → HTTP kodu: Invalid 400, NotFound 404, Engine 502, Unavailable 503, 
 - Sahte ManagerApi ile tokio testleri.
 - Karşılık gelen Python testleri: P\tests\api_guvenlik_test.py, api_debug_duzeltme_test.py, local_api_startup_test.py, add_blob_test.py, pdf_handoff_http_test.py, bosta_uyku_listener_test.py.
 
-SONUC: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_E.md
+SONUC: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_E.md

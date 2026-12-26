@@ -254,15 +254,15 @@ Exit: 0
 [301b-clippy.log](301b-clippy.log)
 
 ```text
-cargo :     Checking afudm-core v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\crates\afudm-core)
+cargo :     Checking afudm-core v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs\crates\afudm-core)
 At line:2 char:1
 + cargo clippy --manifest-path rs/Cargo.toml --all-targets -- -D warnin ...
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (    Checking af...tes\afudm-core):String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
 
-    Checking afudm-api v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\crates\afudm-api)
-    Checking afudm-extras v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_301\rs\crates\afudm-extras)
+    Checking afudm-api v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs\crates\afudm-api)
+    Checking afudm-extras v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_301\rs\crates\afudm-extras)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.10s
 ```
 

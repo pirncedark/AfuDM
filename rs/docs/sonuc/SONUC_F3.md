@@ -64,7 +64,7 @@ Yeni bağlananlar: `kaydet_bilgi`, `probe_link`, `settings_save`, `clear_finishe
 
 Clippy (`cargo clippy --manifest-path app\Cargo.toml -- -D warnings`), son çalıştırma:
 ```
-    Checking afudm-extras v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
+    Checking afudm-extras v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras)
     Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.94s
 CLIPPY_EXIT=0
 ```

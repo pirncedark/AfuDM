@@ -1,10 +1,10 @@
 # AfuDM 3.0 Rust ekibi — ORTAK KURALLAR (her görevde geçerli)
 
 ## Yerler
-- Rust çalışma alanı: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs  (cargo komutları BURADA)
-- Python kaynağı (YALNIZ OKU, ASLA YAZMA): C:\Users\afuuu\Desktop\afuproject\AfuDM
+- Rust çalışma alanı: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs  (cargo komutları BURADA)
+- Python kaynağı (YALNIZ OKU, ASLA YAZMA): C:\Users\kullanici\Desktop\afuproject\AfuDM
   Bu klasörde kullanıcının commitlenmemiş işi var. Ona dokunma, orada test/derleme koşma.
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs altındaki Python dosyalarına da DOKUNMA; yalnız rs\ altında çalış.
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs altındaki Python dosyalarına da DOKUNMA; yalnız rs\ altında çalış.
 - Benzer adlı kopyalar (AfuDM\_yedek, AfuDM\build_out, AfuDM_wt_*) referans DEĞİL.
 
 ## Sahiplik (çakışmayı önler)

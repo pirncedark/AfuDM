@@ -1,12 +1,12 @@
 # Ekip H: Paylaşım, tünel, SMB, mobil eşleme (claude kod ajanı)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
-Çalışma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs
-Python kaynağı (YALNIZ OKU): P = C:\Users\afuuu\Desktop\afuproject\AfuDM
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Çalışma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs
+Python kaynağı (YALNIZ OKU): P = C:\Users\kullanici\Desktop\afuproject\AfuDM
 
 ## ÇALIŞACAĞIN DOSYALAR
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras\src\h\ (mod.rs ve alt dosyalar)
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras\Cargo.toml: yalnız [dependencies] sonuna satır ekle
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_H.md
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras\src\h\ (mod.rs ve alt dosyalar)
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-extras\Cargo.toml: yalnız [dependencies] sonuna satır ekle
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_H.md
 DOKUNMA: extras\src\lib.rs, g1\, g2\, afudm-core, afudm-api.
 
 ## Python kaynağı

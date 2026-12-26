@@ -46,8 +46,8 @@ Durum: KISMİ ama uçtan uca çalışıyor. Exe açılıyor, motor (aria2 + stor
 - `cargo clippy --manifest-path app\Cargo.toml -- -D warnings`: çıkış 0 (2. tur kodu dahil).
 - `cargo build --release --manifest-path app\Cargo.toml`: çıkış 0. Çıktı kuyruğu:
 ```
-   Compiling afudm-app v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\app)
-   Compiling afudm-core v3.0.0 (C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
+   Compiling afudm-app v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\app)
+   Compiling afudm-core v3.0.0 (C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core)
     Finished `release` profile [optimized] target(s) in 4m 14s
 ```
   (Bir kez rustc `STATUS_DLL_INIT_FAILED` ile çöktü; yeniden çalıştırmada geçti.)

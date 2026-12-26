@@ -1,17 +1,17 @@
 # Entegrasyon-1: A/B/C/E toparlama (opencode)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
-Çalışma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs
-Python kaynağı (YALNIZ OKU): P = C:\Users\afuuu\Desktop\afuproject\AfuDM
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Çalışma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs
+Python kaynağı (YALNIZ OKU): P = C:\Users\kullanici\Desktop\afuproject\AfuDM
 
 Codex kotası bitti; A, B, C ve E ekipleri işi yarım bıraktı. Sen derleme, test ve clippy'yi yeşile çekeceksin, ayrıca eksik küçük parçaları tamamlayacaksın.
 
 ## ÇALIŞACAĞIN DOSYALAR
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-engine\ (her şey)
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db\ (her şey)
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-api\ (her şey)
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\src\queue.rs ve queue\ alt modülleri
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\src\torrent.rs: aşağıdaki 3. ve 4. maddelerle sınırlı
-- C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_A.md, SONUC_B.md, SONUC_C.md, SONUC_E.md (güncelle ya da yaz)
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-engine\ (her şey)
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-db\ (her şey)
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-api\ (her şey)
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\src\queue.rs ve queue\ alt modülleri
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\crates\afudm-core\src\torrent.rs: aşağıdaki 3. ve 4. maddelerle sınırlı
+- C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_A.md, SONUC_B.md, SONUC_C.md, SONUC_E.md (güncelle ya da yaz)
 DOKUNMA: video.rs, butunluk.rs, afudm-extras, app\, afudm-types, afudm-core\src\lib.rs.
 
 ## Yapılacaklar (sırayla)
@@ -27,4 +27,4 @@ DOKUNMA: video.rs, butunluk.rs, afudm-extras, app\, afudm-types, afudm-core\src\
 8. SONUC_A/B/C/E: her biri taşınan fonksiyon listesini (✅/⚠) ve gerçek test çıktısını içersin.
 
 Not: Bu makinede cargo internete erişebiliyor. Ayrı bir CARGO_HOME ya da yerel önbellek KURMA; varsayılanı kullan.
-SONUC (genel): C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_FIX1.md, içinde her maddenin gerçek komut çıktısı.
+SONUC (genel): C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_FIX1.md, içinde her maddenin gerçek komut çıktısı.

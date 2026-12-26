@@ -1,9 +1,9 @@
 # Entegrasyon-6: T2 bulgularını kapat (iki codex, paralel)
-Önce oku: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
-Bulgu raporu: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_T2.md ("📍 Yeniden üretilebilir bulgular" bölümü ve sonrası)
-Test araçları: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs\tests_hata\ (README'ye bak)
-Çalışma dizini: C:\Users\afuuu\Desktop\afuproject\AfuDM_rs\rs
-Python kaynağı (YALNIZ OKU): P = C:\Users\afuuu\Desktop\afuproject\AfuDM
+Önce oku: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\EKIP_KURALLARI.md
+Bulgu raporu: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\docs\sonuc\SONUC_T2.md ("📍 Yeniden üretilebilir bulgular" bölümü ve sonrası)
+Test araçları: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs\tests_hata\ (README'ye bak)
+Çalışma dizini: C:\Users\kullanici\Desktop\afuproject\AfuDM_rs\rs
+Python kaynağı (YALNIZ OKU): P = C:\Users\kullanici\Desktop\afuproject\AfuDM
 Kullanıcının çalışan AfuDM'ine (6810/6811), P\data ve AfuDM.exe'ye DOKUNMA. Pencere açma. Test süreçlerini sonunda kapat; Temp\afudm_* altında kendi başlattığın python/aria2c kalmasın.
 
 ## 6a: Köprü biçim farkları → YALNIZ app\src\ (bridge.rs, kopru_g.rs, kopru_h.rs)
