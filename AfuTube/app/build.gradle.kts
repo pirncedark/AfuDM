@@ -145,7 +145,7 @@ dependencies {
     // WizardCut'ın FFmpegKitNext AAR'ı (LGPL, kaynak teklifi wizardcut res/raw içinde).
     implementation(files("../feature/wizardcut/third_party/ffmpeg-kit-next/ffmpeg-kit-next-8.1.0.aar"))
     testImplementation("junit:junit:4.13.2")
-    testImplementation("org.jetbrains.kotlin:kotlin-test-junit:2.4.10")
+    testImplementation("org.jetbrains.kotlin:kotlin-test-junit:2.5.0")
     androidTestImplementation("androidx.test:runner:1.6.2")
     androidTestImplementation("androidx.test.ext:junit:1.2.1")
     androidTestImplementation(platform("androidx.compose:compose-bom:2026.09.00"))
