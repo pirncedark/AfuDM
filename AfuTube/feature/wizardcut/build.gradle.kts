@@ -289,7 +289,7 @@ dependencies {
     implementation("androidx.profileinstaller:profileinstaller:1.4.1")
 
     implementation("io.coil-kt.coil3:coil-compose:3.5.0")
-    implementation("io.coil-kt.coil3:coil-video:3.5.0")
+    implementation("io.coil-kt.coil3:coil-video:3.7.0")
 
     implementation("com.microsoft.onnxruntime:onnxruntime-android:1.26.0")
     implementation("com.google.mediapipe:tasks-vision:1.0.0")
