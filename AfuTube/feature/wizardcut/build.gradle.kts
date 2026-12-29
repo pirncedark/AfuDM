@@ -301,5 +301,5 @@ dependencies {
     implementation("com.arthenica:smart-exception-java:0.2.1")
 
     implementation("io.github.kaleyravideo:android-deepfilternet:0.0.8")
-    implementation("com.squareup.okhttp3:okhttp:5.5.0")
+    implementation("com.squareup.okhttp3:okhttp:5.5.1")
 }
