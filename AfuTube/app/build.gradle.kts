@@ -117,7 +117,7 @@ dependencies {
 
 
     // ── Hilt (Edit sekmesindeki wizardcut modülü Hilt ile çalışır) ─────────
-    implementation("com.google.dagger:hilt-android:2.60.1")
+    implementation("com.google.dagger:hilt-android:2.61")
     ksp("com.google.dagger:hilt-compiler:2.60.1")
 
     // ── Coil (thumbnail yükleme) ──────────────────────────────────────────
